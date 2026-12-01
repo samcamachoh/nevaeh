@@ -1,11 +1,11 @@
 # Nevaeh Coffee Company
 
-A focused, static landing page for Nevaeh — a mobile coffee cart appearing at pop-ups across Central Florida.
+A focused, static landing page for Nevaeh — a mobile coffee cart. The main goal is to get visitors to email a request to host Nevaeh at their event.
 
 ## Site structure
 
 - A direct introduction to the coffee cart
-- A pop-up schedule message and contact link for prospective hosts
+- A "request Nevaeh" call to action (prefilled mailto) in the nav, hero, how-it-works, and footer sections
 
 The site is intentionally lightweight: one HTML file, no dependencies, no build step, no embedded forms, and no client-side JavaScript.
 
