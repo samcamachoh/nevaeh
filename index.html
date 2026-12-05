@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root{
       --plum:#834a65;
@@ -32,7 +32,6 @@
       --white:#ffffff;
       --muted:#6e5862;
       --line:rgba(131,74,101,.28);
-      --serif:"Cormorant Garamond",Georgia,"Iowan Old Style",serif;
       --sans:Outfit,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
     }
     *{box-sizing:border-box}
@@ -101,18 +100,16 @@
       min-height:48px;
     }
     .mark{
-      display:grid;
-      place-items:center;
-      width:42px;
-      height:42px;
-      background:var(--plum);
+      display:block;
+      width:30px;
+      height:38px;
     }
-    .mark img{width:26px;height:32px;object-fit:contain}
+    .mark img{width:100%;height:100%;object-fit:contain}
     .word{
-      font-family:var(--serif);
+      font-family:var(--sans);
       font-weight:500;
-      font-size:1.65rem;
-      letter-spacing:.01em;
+      font-size:1.35rem;
+      letter-spacing:-.02em;
       line-height:1;
     }
     .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 22px}
@@ -144,23 +141,23 @@
     }
     h1,h2{
       margin:0;
-      font-family:var(--serif);
-      font-weight:500;
-      letter-spacing:-.02em;
+      font-family:var(--sans);
+      font-weight:600;
+      letter-spacing:-.04em;
       line-height:.95;
       text-wrap:balance;
     }
-    h1{font-size:clamp(4rem,7.2vw,6.6rem)}
+    h1{font-size:clamp(3.6rem,6.4vw,5.6rem)}
     h1 em,h2 em{
       display:block;
       margin-top:.45em;
       max-width:16em;
-      font-family:var(--serif);
-      font-style:italic;
-      font-weight:500;
-      font-size:clamp(1.65rem,2.5vw,2.15rem);
-      line-height:1.25;
-      letter-spacing:0;
+      font-family:var(--sans);
+      font-style:normal;
+      font-weight:400;
+      font-size:clamp(1.35rem,2.1vw,1.7rem);
+      line-height:1.35;
+      letter-spacing:-.02em;
       color:var(--plum);
     }
     .hero-copy,.find-copy{
@@ -195,18 +192,14 @@
     .brand-panel{
       margin:0;
       justify-self:end;
-      width:min(100%,260px);
-      aspect-ratio:1;
-      display:grid;
-      place-items:center;
-      background:var(--plum);
+      width:min(100%,210px);
     }
-    .brand-panel img{width:68%;height:auto}
+    .brand-panel img{width:100%;height:auto}
     .drinks{
       background:var(--white);
       padding:clamp(88px,11vw,132px) 0;
     }
-    .drinks h2{font-size:clamp(3rem,5.5vw,4.6rem)}
+    .drinks h2{font-size:clamp(2.6rem,4.6vw,3.8rem);letter-spacing:-.04em}
     .menu{
       list-style:none;
       margin:48px 0 0;
@@ -223,11 +216,11 @@
     }
     .menu h3{
       margin:0;
-      font-family:var(--serif);
+      font-family:var(--sans);
       font-weight:500;
-      font-size:clamp(1.85rem,2.8vw,2.45rem);
-      line-height:1.1;
-      letter-spacing:-.01em;
+      font-size:clamp(1.45rem,2.2vw,1.85rem);
+      line-height:1.15;
+      letter-spacing:-.03em;
     }
     .menu p{
       margin:0;
@@ -236,13 +229,19 @@
       font-size:1.02rem;
       line-height:1.7;
     }
+    .menu-photo{align-items:start}
+    .menu-photo img{
+      width:min(240px,100%);
+      height:auto;
+      margin-top:16px;
+    }
     .find-us{
       background:var(--plum);
       color:var(--cream);
       padding:clamp(96px,12vw,148px) 0;
     }
     .find-us .eyebrow{color:var(--cream)}
-    .find-us h2{font-size:clamp(3.2rem,6vw,5rem);max-width:12ch}
+    .find-us h2{font-size:clamp(2.8rem,5vw,4.4rem);letter-spacing:-.04em;max-width:12ch}
     .find-copy{color:var(--cream)}
     .find-us .button{background:var(--white);color:var(--plum);border-color:var(--white)}
     .find-us .button.alt{background:transparent;color:var(--cream);border-color:var(--cream)}
@@ -257,10 +256,10 @@
       align-items:center;
       gap:12px;
       margin:0 0 16px;
-      font-family:var(--serif);
+      font-family:var(--sans);
       font-weight:500;
-      font-size:clamp(1.6rem,2.4vw,2rem);
-      letter-spacing:.01em;
+      font-size:clamp(1.25rem,2vw,1.5rem);
+      letter-spacing:-.03em;
       line-height:1;
     }
     .footer-row{
@@ -289,7 +288,7 @@
     }
     @media(max-width:800px){
       .hero-grid{grid-template-columns:1fr;gap:40px}
-      .brand-panel{justify-self:start;width:min(200px,56vw)}
+      .brand-panel{justify-self:start;width:min(160px,46vw)}
     }
     @media(max-width:640px){
       .wrap{width:min(1080px,calc(100% - 40px))}
@@ -312,7 +311,7 @@
       *,*::before,*::after{transition:none !important}
     }
     @media(forced-colors:active){
-      .button,.brand-panel,.mark{border:1px solid ButtonText}
+      .button{border:1px solid ButtonText}
     }
   </style>
   <script type="application/ld+json">
@@ -329,7 +328,12 @@
       {"@type":"City","name":"Orlando","containedInPlace":{"@type":"State","name":"Florida"}},
       {"@type":"City","name":"Saint Cloud","containedInPlace":{"@type":"State","name":"Florida"}}
     ],
-    "image":"https://nevaeh-coffee.com/og-image.png"
+    "image":"https://nevaeh-coffee.com/og-image.png",
+    "sameAs":[
+      "https://www.instagram.com/tastenevaeh",
+      "https://www.threads.net/@tastenevaeh",
+      "https://www.tiktok.com/@tastenevaeh"
+    ]
   }
   </script>
 </head>
@@ -339,7 +343,7 @@
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="/">
-        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
+        <span class="mark"><img src="mark-plum.png" alt="" width="416" height="512"></span>
         <span class="word">Nevaeh</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -366,7 +370,7 @@
           </div>
         </div>
         <figure class="brand-panel">
-          <img src="mark.png" alt="" width="188" height="240" fetchpriority="high">
+          <img src="mark-plum.png" alt="" width="416" height="512" fetchpriority="high">
         </figure>
       </div>
     </section>
@@ -392,6 +396,13 @@
             <h3>Tiramisu Latte</h3>
             <p>Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
           </li>
+          <li class="menu-photo">
+            <h3>Strawberry Matcha</h3>
+            <div>
+              <p>Matcha topped with strawberry cold foam.</p>
+              <img src="strawberry-matcha.jpg" width="900" height="1200" alt="Green matcha topped with pink strawberry cold foam in a Nevaeh cup.">
+            </div>
+          </li>
         </ul>
       </div>
     </section>
@@ -400,10 +411,11 @@
       <div class="wrap">
         <p class="eyebrow">Kissimmee · Orlando · Saint Cloud</p>
         <h2 id="find-title">Follow<br>the cart.</h2>
-        <p class="find-copy">Upcoming pop-ups are posted on Instagram and Threads. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
+        <p class="find-copy">Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
         <div class="actions">
-          <a class="button" href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="button alt" href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button" href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button alt" href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button alt" href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
           <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
         </div>
       </div>
@@ -413,7 +425,7 @@
   <footer>
     <div class="wrap">
       <p class="footer-brand">
-        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
+        <span class="mark"><img src="mark-plum.png" alt="" width="416" height="512"></span>
         Nevaeh Coffee Company
       </p>
       <div class="footer-row">
@@ -422,8 +434,9 @@
           <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
         </p>
         <p class="footer-social">
-          <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
         </p>
       </div>
     </div>
