@@ -4,22 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud</title>
-  <meta name="description" content="Nevaeh is a mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
+  <meta name="description" content="Nevaeh Coffee Company is a mobile coffee cart serving espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida. Host the cart or follow @tastenevaeh for locations.">
   <link rel="canonical" href="https://nevaeh-coffee.com/">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="alternate" type="text/markdown" href="https://nevaeh-coffee.com/index.md" title="Markdown version">
+  <link rel="describedby" href="https://nevaeh-coffee.com/llms.txt" title="llms.txt">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Nevaeh Coffee Company">
   <meta name="theme-color" content="#834a65">
+  <meta name="geo.region" content="US-FL">
+  <meta name="geo.placename" content="Kissimmee, Orlando, Saint Cloud">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Nevaeh Coffee Company">
   <meta property="og:url" content="https://nevaeh-coffee.com/">
   <meta property="og:title" content="Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud">
-  <meta property="og:description" content="A mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
+  <meta property="og:description" content="A mobile coffee cart serving espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida. Follow @tastenevaeh or email to host a pop-up.">
   <meta property="og:image" content="https://nevaeh-coffee.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nevaeh Coffee Company — mobile pop-up coffee cart">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud">
-  <meta name="twitter:description" content="A mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
+  <meta name="twitter:description" content="A mobile coffee cart serving espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida. Follow @tastenevaeh or email to host a pop-up.">
   <meta name="twitter:image" content="https://nevaeh-coffee.com/og-image.png">
-  <link rel="icon" href="/apple-touch-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="twitter:image:alt" content="Nevaeh Coffee Company — mobile pop-up coffee cart">
+  <link rel="icon" href="/apple-touch-icon.png" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
@@ -341,22 +352,115 @@
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
-    "@type":"FoodEstablishment",
-    "name":"Nevaeh Coffee Company",
-    "url":"https://nevaeh-coffee.com/",
-    "email":"info@nevaeh-coffee.com",
-    "description":"A mobile coffee cart pouring espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.",
-    "servesCuisine":["Coffee","Espresso"],
-    "areaServed":[
-      {"@type":"City","name":"Kissimmee","containedInPlace":{"@type":"State","name":"Florida"}},
-      {"@type":"City","name":"Orlando","containedInPlace":{"@type":"State","name":"Florida"}},
-      {"@type":"City","name":"Saint Cloud","containedInPlace":{"@type":"State","name":"Florida"}}
-    ],
-    "image":"https://nevaeh-coffee.com/og-image.png",
-    "sameAs":[
-      "https://www.instagram.com/tastenevaeh",
-      "https://www.threads.net/@tastenevaeh",
-      "https://www.tiktok.com/@tastenevaeh"
+    "@graph":[
+      {
+        "@type":["FoodEstablishment","CafeOrCoffeeShop"],
+        "@id":"https://nevaeh-coffee.com/#business",
+        "name":"Nevaeh Coffee Company",
+        "alternateName":"Nevaeh",
+        "slogan":"Heaven, poured.",
+        "url":"https://nevaeh-coffee.com/",
+        "email":"info@nevaeh-coffee.com",
+        "description":"A mobile coffee cart pouring espresso drinks and specialty lattes at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.",
+        "foundingDate":"2024",
+        "logo":{
+          "@type":"ImageObject",
+          "url":"https://nevaeh-coffee.com/mark-plum.png",
+          "width":416,
+          "height":512
+        },
+        "image":[
+          "https://nevaeh-coffee.com/og-image.png",
+          "https://nevaeh-coffee.com/strawberry-matcha.jpg"
+        ],
+        "servesCuisine":["Coffee","Espresso","Matcha"],
+        "address":{
+          "@type":"PostalAddress",
+          "addressLocality":"Kissimmee",
+          "addressRegion":"FL",
+          "addressCountry":"US"
+        },
+        "areaServed":[
+          {"@type":"City","name":"Kissimmee","containedInPlace":{"@type":"State","name":"Florida","sameAs":"https://en.wikipedia.org/wiki/Florida"}},
+          {"@type":"City","name":"Orlando","containedInPlace":{"@type":"State","name":"Florida","sameAs":"https://en.wikipedia.org/wiki/Florida"}},
+          {"@type":"City","name":"Saint Cloud","containedInPlace":{"@type":"State","name":"Florida","sameAs":"https://en.wikipedia.org/wiki/Florida"}}
+        ],
+        "contactPoint":{
+          "@type":"ContactPoint",
+          "contactType":"customer service",
+          "email":"info@nevaeh-coffee.com",
+          "areaServed":"US-FL",
+          "availableLanguage":["English"]
+        },
+        "sameAs":[
+          "https://www.instagram.com/tastenevaeh",
+          "https://www.threads.net/@tastenevaeh",
+          "https://www.tiktok.com/@tastenevaeh"
+        ],
+        "hasMenu":{"@id":"https://nevaeh-coffee.com/#menu"}
+      },
+      {
+        "@type":"Menu",
+        "@id":"https://nevaeh-coffee.com/#menu",
+        "name":"Drinks on the Nevaeh coffee cart",
+        "hasMenuSection":{
+          "@type":"MenuSection",
+          "name":"Signature drinks",
+          "hasMenuItem":[
+            {
+              "@type":"MenuItem",
+              "name":"Honey Vanilla Latte",
+              "description":"Floral honey and soft vanilla round out a rich double shot without hiding the coffee."
+            },
+            {
+              "@type":"MenuItem",
+              "name":"Maple Pancake Shaken Espresso",
+              "description":"Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning."
+            },
+            {
+              "@type":"MenuItem",
+              "name":"Pumpkin Spiced Latte",
+              "description":"Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish."
+            },
+            {
+              "@type":"MenuItem",
+              "name":"Tiramisu Latte",
+              "description":"Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour."
+            },
+            {
+              "@type":"MenuItem",
+              "name":"Strawberry Matcha",
+              "description":"Matcha topped with strawberry cold foam.",
+              "image":"https://nevaeh-coffee.com/strawberry-matcha.jpg"
+            }
+          ]
+        }
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://nevaeh-coffee.com/#website",
+        "url":"https://nevaeh-coffee.com/",
+        "name":"Nevaeh Coffee Company",
+        "description":"Official site for Nevaeh, a mobile coffee cart at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.",
+        "inLanguage":"en-US",
+        "publisher":{"@id":"https://nevaeh-coffee.com/#business"}
+      },
+      {
+        "@type":"WebPage",
+        "@id":"https://nevaeh-coffee.com/#webpage",
+        "url":"https://nevaeh-coffee.com/",
+        "name":"Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando & Saint Cloud",
+        "description":"Nevaeh Coffee Company is a mobile coffee cart serving espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.",
+        "isPartOf":{"@id":"https://nevaeh-coffee.com/#website"},
+        "about":{"@id":"https://nevaeh-coffee.com/#business"},
+        "primaryImageOfPage":{
+          "@type":"ImageObject",
+          "url":"https://nevaeh-coffee.com/og-image.png",
+          "width":1200,
+          "height":630
+        },
+        "inLanguage":"en-US"
+      }
     ]
   }
   </script>

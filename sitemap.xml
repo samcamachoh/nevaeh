@@ -4,12 +4,17 @@
   <url>
     <loc>https://nevaeh-coffee.com/</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://nevaeh-coffee.com/og-image.png</image:loc>
       <image:title>Nevaeh Coffee Company — pop-up coffee cart</image:title>
       <image:caption>A mobile coffee cart at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://nevaeh-coffee.com/strawberry-matcha.jpg</image:loc>
+      <image:title>Strawberry Matcha</image:title>
+      <image:caption>Green matcha topped with pink strawberry cold foam in a Nevaeh cup.</image:caption>
     </image:image>
   </url>
 </urlset>
