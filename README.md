@@ -7,16 +7,19 @@ A focused, static landing page for Nevaeh — a mobile coffee cart appearing at 
 - A direct introduction to the coffee cart
 - A pop-up schedule message and contact link for prospective hosts
 
-The site is intentionally lightweight: one HTML file, no dependencies, no build step, no embedded forms, and no client-side JavaScript.
+The site is intentionally lightweight: one HTML file, no build step, no embedded forms, and no client-side JavaScript. Display type loads from Google Fonts.
 
-The visual direction is luxurious and minimal: deep espresso, warm ivory, muted bronze, high-contrast editorial typography, fine rules, and generous spacing. The landing page intentionally uses no photography; the responsive Nevaeh mark appears only in the header.
+The visual direction is a high-contrast street poster: near-black espresso, warm newsprint, the brand plum (`#7a5368`), and a hotter plum accent. Oversized condensed type, a scrolling marquee, sticker shadows, and a light grain texture. The page still uses no photography. `mark.png` and `sticker.png` are cropped from the intact logo files `Nevaeh (1).png` and `Nevaeh.png`. `nevaeh-logo.png` and `N Responsive.jpg` in the repo are truncated and do not decode, so the page does not reference them.
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | The complete site, including styles and structured data |
-| `N Responsive.jpg` | Responsive Nevaeh mark used in the header |
+| `mark.png` | Header and footer mark, cropped from `Nevaeh (1).png` |
+| `sticker.png` | Hero sticker, cropped from `Nevaeh.png` |
+| `grain.png` | Tiled noise texture |
+| `N Responsive.jpg` | Legacy responsive mark (truncated file, not used on the page) |
 | `og-image.png` | Existing social sharing image |
 | `apple-touch-icon.png` | Home-screen icon |
 | `robots.txt` | Search crawler rules |
