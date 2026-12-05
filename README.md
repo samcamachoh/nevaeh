@@ -9,7 +9,7 @@ A focused, static landing page for Nevaeh — a mobile coffee cart appearing at 
 
 The site is intentionally lightweight: one HTML file, no build step, no embedded forms, and no client-side JavaScript. Display type loads from Google Fonts.
 
-The visual direction is a high-contrast street poster: near-black espresso, warm newsprint, the brand plum (`#7a5368`), and a hotter plum accent. Oversized condensed type, a scrolling marquee, sticker shadows, and a light grain texture. The page still uses no photography. `mark.png` and `sticker.png` are cropped from the intact logo files `Nevaeh (1).png` and `Nevaeh.png`. `nevaeh-logo.png` and `N Responsive.jpg` in the repo are truncated and do not decode, so the page does not reference them.
+The visual direction is a high-contrast street poster: near-black espresso, warm newsprint, a deep violet (`#7e22ce`), and an electric purple accent (`#c45cff`). Oversized condensed type, a scrolling marquee, sticker shadows, and a light grain texture. The page still uses no photography. `mark.png` and `sticker.png` are cropped from the intact logo files `Nevaeh (1).png` and `Nevaeh.png`. `nevaeh-logo.png` and `N Responsive.jpg` in the repo are truncated and do not decode, so the page does not reference them.
 
 ## Files
 
