@@ -7,7 +7,7 @@
   <meta name="description" content="Nevaeh is a mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
   <link rel="canonical" href="https://nevaeh-coffee.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#c45cff">
+  <meta name="theme-color" content="#834a65">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nevaeh Coffee Company">
   <meta property="og:url" content="https://nevaeh-coffee.com/">
@@ -22,65 +22,51 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root{
-      --ink:#110c0e;
-      --paper:#f3eee6;
-      --cream:#f6f1e8;
-      --plum:#7e22ce;
-      --punch:#c45cff;
-      --blush:#e8c9ff;
-      --muted:#cbb8c2;
-      --muted-ink:#4e4248;
-      --tan:#cfa985;
-      --display:"Bebas Neue","Arial Narrow",Impact,sans-serif;
-      --serif:"Instrument Serif",Georgia,"Iowan Old Style",serif;
+      --plum:#834a65;
+      --plum-deep:#6d3b52;
+      --ink:#24141c;
+      --cream:#f7f3f1;
+      --white:#ffffff;
+      --muted:#6e5862;
+      --line:rgba(131,74,101,.28);
+      --serif:"Cormorant Garamond",Georgia,"Iowan Old Style",serif;
       --sans:Outfit,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      --mono:"Space Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
     }
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:96px;background:var(--ink)}
+    html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--cream)}
     body{
       margin:0;
-      background:var(--ink);
-      color:var(--cream);
+      background:var(--cream);
+      color:var(--ink);
       font-family:var(--sans);
       font-weight:400;
-      line-height:1.6;
+      line-height:1.7;
       -webkit-font-smoothing:antialiased;
       text-rendering:optimizeLegibility;
-    }
-    body::before{
-      content:"";
-      position:fixed;
-      inset:0;
-      z-index:70;
-      pointer-events:none;
-      opacity:.2;
-      mix-blend-mode:overlay;
-      background-image:url("grain.png");
-      background-size:160px 160px;
     }
     img{display:block;max-width:100%;height:auto}
     a{color:inherit}
     p{text-wrap:pretty}
-    .wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
+    .wrap{width:min(1080px,calc(100% - 48px));margin-inline:auto}
     .skip{
       position:absolute;
-      left:12px;
+      left:16px;
       top:-48px;
       z-index:90;
-      background:var(--punch);
-      color:var(--ink);
-      font-family:var(--mono);
+      background:var(--plum);
+      color:var(--white);
+      font-family:var(--sans);
       font-size:.75rem;
-      letter-spacing:.08em;
+      font-weight:500;
+      letter-spacing:.16em;
       text-transform:uppercase;
       text-decoration:none;
-      padding:10px 12px;
+      padding:10px 14px;
     }
-    .skip:focus{top:10px}
+    .skip:focus{top:12px}
     .sr-only{
       position:absolute;
       width:1px;
@@ -92,337 +78,241 @@
       white-space:nowrap;
       border:0;
     }
-    .marquee{
-      overflow:hidden;
-      background:var(--punch);
-      color:var(--ink);
-      border-bottom:2px solid var(--ink);
-    }
-    .marquee-track{
-      display:flex;
-      width:max-content;
-      animation:ticker 32s linear infinite;
-    }
-    .marquee span{
-      padding:11px 0 8px;
-      font-family:var(--display);
-      font-size:clamp(1.35rem,2vw,1.7rem);
-      letter-spacing:.08em;
-      line-height:1;
-      white-space:nowrap;
-    }
-    @keyframes ticker{to{transform:translateX(-50%)}}
     .site-header{
       position:sticky;
       top:0;
       z-index:40;
-      background:var(--ink);
-      border-bottom:1px solid rgba(246,241,232,.16);
+      background:rgba(247,243,241,.94);
+      border-bottom:1px solid var(--line);
+      backdrop-filter:saturate(1.2) blur(8px);
     }
     .nav{
-      min-height:74px;
+      min-height:76px;
       display:flex;
       align-items:center;
       justify-content:space-between;
-      gap:20px;
+      gap:24px;
     }
     .brand{
       display:flex;
       align-items:center;
-      gap:10px;
+      gap:12px;
       text-decoration:none;
       min-height:48px;
     }
-    .brand img{width:38px;height:48px;object-fit:contain}
+    .mark{
+      display:grid;
+      place-items:center;
+      width:42px;
+      height:42px;
+      background:var(--plum);
+    }
+    .mark img{width:26px;height:32px;object-fit:contain}
     .word{
-      font-family:var(--display);
-      font-size:2rem;
-      letter-spacing:.12em;
+      font-family:var(--serif);
+      font-weight:500;
+      font-size:1.65rem;
+      letter-spacing:.01em;
       line-height:1;
     }
-    .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 20px}
+    .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 22px}
     .nav-links a{
       display:inline-flex;
       align-items:center;
       min-height:44px;
-      font-family:var(--mono);
-      font-size:.78rem;
-      letter-spacing:.08em;
+      font-size:.72rem;
+      font-weight:500;
+      letter-spacing:.18em;
       text-transform:uppercase;
-      text-decoration:underline;
-      text-decoration-thickness:1px;
-      text-underline-offset:5px;
-      text-decoration-color:rgba(246,241,232,.4);
+      text-decoration:none;
     }
-    .nav-links a:hover{color:var(--punch);text-decoration-color:var(--punch)}
-    .hero{padding:48px 0 88px}
-    .eyebrow{
-      margin:0 0 22px;
-      font-family:var(--mono);
-      font-size:.8rem;
-      font-weight:700;
-      letter-spacing:.16em;
-      text-transform:uppercase;
-      color:var(--blush);
-    }
+    .nav-links a:hover{color:var(--plum)}
+    .hero{padding:clamp(64px,9vw,108px) 0 clamp(80px,11vw,128px)}
     .hero-grid{
       display:grid;
-      grid-template-columns:minmax(0,1fr) min(280px,28vw);
-      grid-template-areas:
-        "title sticker"
-        "foot sticker";
-      column-gap:48px;
-      row-gap:36px;
+      grid-template-columns:minmax(0,1.15fr) minmax(200px,280px);
+      gap:48px 72px;
       align-items:center;
     }
-    h1,h2{margin:0;font-weight:400;text-wrap:balance}
-    h1{grid-area:title;container-type:inline-size}
-    h2{container-type:inline-size}
-    .mega{
-      display:block;
-      font-family:var(--display);
-      font-size:clamp(4.4rem,18vw,9rem);
-      line-height:.82;
-      letter-spacing:.01em;
+    .eyebrow{
+      margin:0 0 22px;
+      color:var(--plum);
+      font-size:.72rem;
+      font-weight:500;
+      letter-spacing:.22em;
       text-transform:uppercase;
     }
-    h1 .mega{font-size:clamp(4.8rem,22cqi,12rem)}
-    .outline{color:var(--cream)}
-    @supports (-webkit-text-stroke:1px #fff){
-      .outline{
-        color:var(--ink);
-        -webkit-text-stroke:max(2px,.02em) var(--cream);
-      }
+    h1,h2{
+      margin:0;
+      font-family:var(--serif);
+      font-weight:500;
+      letter-spacing:-.02em;
+      line-height:.95;
+      text-wrap:balance;
     }
+    h1{font-size:clamp(4rem,7.2vw,6.6rem)}
     h1 em,h2 em{
       display:block;
-      margin:0.22em 0 0;
+      margin-top:.45em;
       max-width:16em;
       font-family:var(--serif);
       font-style:italic;
-      font-weight:400;
-      font-size:clamp(1.85rem,3.1vw,2.85rem);
-      line-height:1.08;
-      letter-spacing:-.03em;
-      color:var(--punch);
-    }
-    .sticker-wrap{
-      grid-area:sticker;
-      position:relative;
-      margin:0;
-      justify-self:end;
-      width:min(100%,260px);
-      transform:rotate(-6deg);
-    }
-    .sticker-wrap img{
-      width:100%;
-      height:auto;
-      background:var(--tan);
-      box-shadow:12px 12px 0 var(--punch);
-    }
-    .stamp{
-      position:absolute;
-      left:8px;
-      bottom:16px;
-      margin:0;
-      padding:9px 10px 8px;
-      background:var(--punch);
-      color:var(--ink);
-      border:2px solid var(--ink);
-      box-shadow:4px 4px 0 var(--ink);
-      font-family:var(--mono);
-      font-size:.72rem;
-      font-weight:700;
-      letter-spacing:.12em;
-      line-height:1.2;
-      text-align:center;
-      text-transform:uppercase;
-      transform:rotate(8deg);
-    }
-    .hero-foot{
-      grid-area:foot;
-      display:flex;
-      flex-direction:column;
-      align-items:flex-start;
-      gap:28px;
-      max-width:36rem;
+      font-weight:500;
+      font-size:clamp(1.65rem,2.5vw,2.15rem);
+      line-height:1.25;
+      letter-spacing:0;
+      color:var(--plum);
     }
     .hero-copy,.find-copy{
-      margin:0;
-      max-width:36rem;
-      font-size:1.08rem;
-      line-height:1.7;
+      max-width:34rem;
+      margin:28px 0 0;
       color:var(--muted);
+      font-size:1.08rem;
+      font-weight:400;
+      line-height:1.75;
     }
-    .actions{display:flex;flex-wrap:wrap;gap:14px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
     .button{
-      min-height:52px;
+      min-height:48px;
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding:8px 18px 6px;
-      background:var(--punch);
-      color:var(--ink);
-      border:2px solid var(--ink);
-      box-shadow:5px 5px 0 var(--cream);
+      padding:0 22px;
+      background:var(--plum);
+      color:var(--white);
+      border:1px solid var(--plum);
       text-decoration:none;
-      font-family:var(--display);
-      font-size:1.55rem;
-      letter-spacing:.06em;
+      font-size:.74rem;
+      font-weight:500;
+      letter-spacing:.16em;
       line-height:1;
       text-transform:uppercase;
     }
     .button.alt{
-      background:var(--cream);
-      box-shadow:5px 5px 0 var(--punch);
+      background:transparent;
+      color:var(--plum);
     }
+    .brand-panel{
+      margin:0;
+      justify-self:end;
+      width:min(100%,260px);
+      aspect-ratio:1;
+      display:grid;
+      place-items:center;
+      background:var(--plum);
+    }
+    .brand-panel img{width:68%;height:auto}
     .drinks{
-      background:var(--paper);
-      color:var(--ink);
-      padding:clamp(88px,12vw,140px) 0;
+      background:var(--white);
+      padding:clamp(88px,11vw,132px) 0;
     }
-    .drinks .eyebrow{color:var(--plum)}
-    .drinks h2 .mega{font-size:clamp(3.6rem,10vw,6.5rem)}
+    .drinks h2{font-size:clamp(3rem,5.5vw,4.6rem)}
     .menu{
       list-style:none;
-      margin:56px 0 0;
+      margin:48px 0 0;
       padding:0;
-      border-bottom:2px solid var(--ink);
+      border-bottom:1px solid var(--line);
     }
     .menu li{
       display:grid;
-      grid-template-columns:minmax(14rem,.85fr) minmax(0,1.15fr);
-      gap:8px 48px;
+      grid-template-columns:minmax(14rem,.8fr) minmax(0,1.2fr);
+      gap:10px 56px;
       align-items:baseline;
-      padding:32px 0;
-      border-top:2px solid var(--ink);
+      padding:34px 0;
+      border-top:1px solid var(--line);
     }
     .menu h3{
       margin:0;
-      font-family:var(--display);
-      font-weight:400;
-      font-size:clamp(2rem,4vw,3.1rem);
-      line-height:.9;
-      letter-spacing:.02em;
-      text-transform:uppercase;
+      font-family:var(--serif);
+      font-weight:500;
+      font-size:clamp(1.85rem,2.8vw,2.45rem);
+      line-height:1.1;
+      letter-spacing:-.01em;
     }
     .menu p{
       margin:0;
-      max-width:42rem;
-      color:var(--muted-ink);
+      max-width:40rem;
+      color:var(--muted);
       font-size:1.02rem;
-      line-height:1.6;
+      line-height:1.7;
     }
     .find-us{
-      padding:clamp(96px,12vw,150px) 0;
-      background:var(--ink);
-      color:var(--cream);
-    }
-    .find-us h2{max-width:14ch}
-    .find-us h2 .mega{font-size:clamp(4rem,12vw,7.5rem)}
-    .find-copy{margin-top:28px}
-    .find-us .actions{margin-top:36px}
-    footer{
       background:var(--plum);
       color:var(--cream);
-      padding:40px 0 32px;
+      padding:clamp(96px,12vw,148px) 0;
+    }
+    .find-us .eyebrow{color:var(--cream)}
+    .find-us h2{font-size:clamp(3.2rem,6vw,5rem);max-width:12ch}
+    .find-copy{color:var(--cream)}
+    .find-us .button{background:var(--white);color:var(--plum);border-color:var(--white)}
+    .find-us .button.alt{background:transparent;color:var(--cream);border-color:var(--cream)}
+    footer{
+      background:var(--cream);
+      color:var(--ink);
+      padding:36px 0 32px;
+      border-top:1px solid var(--line);
     }
     .footer-brand{
       display:flex;
       align-items:center;
       gap:12px;
-      margin:0 0 18px;
-      font-family:var(--display);
-      font-size:clamp(2rem,4vw,2.6rem);
-      letter-spacing:.08em;
+      margin:0 0 16px;
+      font-family:var(--serif);
+      font-weight:500;
+      font-size:clamp(1.6rem,2.4vw,2rem);
+      letter-spacing:.01em;
       line-height:1;
-      text-transform:uppercase;
     }
-    .footer-brand img{width:36px;height:46px;object-fit:contain}
     .footer-row{
       display:flex;
       flex-wrap:wrap;
       justify-content:space-between;
       gap:8px 28px;
-      padding-top:16px;
-      border-top:1px solid rgba(246,241,232,.4);
-      font-family:var(--mono);
-      font-size:.78rem;
-      letter-spacing:.06em;
+      font-size:.75rem;
+      font-weight:500;
+      letter-spacing:.12em;
       text-transform:uppercase;
     }
     .footer-meta,.footer-social{
       display:flex;
       flex-wrap:wrap;
-      gap:8px 16px;
+      gap:8px 18px;
       margin:0;
     }
     .footer-row a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
-    .footer-meta a{text-transform:none;letter-spacing:0}
-    .footer-row a:hover{color:var(--ink);background:var(--cream);text-decoration:none}
-    :focus-visible{outline:3px solid var(--punch);outline-offset:3px}
-    .button:focus-visible{outline-color:var(--blush);outline-offset:4px}
-    footer :focus-visible{outline-color:var(--cream)}
-    ::selection{background:var(--punch);color:var(--ink)}
+    .footer-meta a{text-transform:none;letter-spacing:0;font-weight:400}
+    :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+    .find-us :focus-visible{outline-color:var(--white)}
+    ::selection{background:var(--plum);color:var(--white)}
     @media(min-width:901px){
-      .wrap{width:min(1080px,calc(100% - 128px))}
+      .wrap{width:min(1080px,calc(100% - 120px))}
     }
-    @media(max-width:900px){
-      .hero{padding:36px 0 64px}
-      .hero-grid{
-        grid-template-columns:1fr;
-        grid-template-areas:
-          "title"
-          "foot"
-          "sticker";
-        row-gap:28px;
-      }
-      .sticker-wrap{width:min(180px,52vw);margin:8px 12px 0 auto}
+    @media(max-width:800px){
+      .hero-grid{grid-template-columns:1fr;gap:40px}
+      .brand-panel{justify-self:start;width:min(200px,56vw)}
     }
     @media(max-width:640px){
-      .wrap{width:min(1080px,calc(100% - 36px))}
-      .nav{align-items:flex-start;flex-direction:column;gap:2px;padding:12px 0 8px}
+      .wrap{width:min(1080px,calc(100% - 40px))}
+      .nav{align-items:flex-start;flex-direction:column;gap:0;padding:14px 0 8px}
       .nav-links{width:100%;justify-content:space-between;gap:8px}
       .actions{width:100%}
       .button{flex:1 1 100%}
-      .menu li{grid-template-columns:1fr;gap:10px;padding:28px 0}
-      .footer-row{align-items:flex-start;flex-direction:column}
+      .menu li{grid-template-columns:1fr;gap:8px;padding:28px 0}
+      .footer-row{flex-direction:column;align-items:flex-start}
     }
-    @media(hover:hover) and (prefers-reduced-motion:no-preference){
-      .button,.sticker-wrap{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
-      .button:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--cream)}
-      .button.alt:hover{box-shadow:9px 9px 0 var(--punch)}
-      .button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cream)}
-      .marquee:hover .marquee-track{animation-play-state:paused}
-      .sticker-wrap:hover{transform:rotate(-2deg) scale(1.02)}
-    }
-    @supports(animation-timeline:scroll()){
-      @media(prefers-reduced-motion:no-preference){
-        .site-header{
-          animation:header-line linear both;
-          animation-timeline:scroll();
-          animation-range:0 180px;
-        }
-      }
-    }
-    @keyframes header-line{
-      from{box-shadow:inset 0 0 0 transparent}
-      to{box-shadow:inset 0 -3px 0 var(--punch)}
+    @media(hover:hover){
+      .button{transition:background .2s ease,color .2s ease,border-color .2s ease}
+      .button:hover{background:var(--plum-deep);border-color:var(--plum-deep)}
+      .button.alt:hover{background:var(--plum);color:var(--white);border-color:var(--plum)}
+      .find-us .button:hover{background:var(--cream);color:var(--plum);border-color:var(--cream)}
+      .find-us .button.alt:hover{background:var(--cream);color:var(--plum);border-color:var(--cream)}
     }
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
-      *,*::before,*::after{
-        animation:none !important;
-        transition:none !important;
-      }
-      .marquee-track{width:auto;flex-wrap:wrap;justify-content:center}
-      .marquee span:last-child{display:none}
-      .marquee span{white-space:normal;text-align:center;padding:12px 16px}
+      *,*::before,*::after{transition:none !important}
     }
     @media(forced-colors:active){
-      body::before{display:none}
-      .button,.stamp,.marquee,.sticker-wrap img{border:1px solid ButtonText;box-shadow:none}
-      .outline{color:CanvasText;-webkit-text-stroke:0}
+      .button,.brand-panel,.mark{border:1px solid ButtonText}
     }
   </style>
   <script type="application/ld+json">
@@ -446,17 +336,10 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Kissimmee ✦ Orlando ✦ Saint Cloud ✦ Pop-up coffee cart ✦ Espresso ✦ Florida ✦&nbsp;</span>
-      <span>Kissimmee ✦ Orlando ✦ Saint Cloud ✦ Pop-up coffee cart ✦ Espresso ✦ Florida ✦&nbsp;</span>
-    </div>
-  </div>
-
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="/">
-        <img src="mark.png" alt="" width="188" height="240">
+        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
         <span class="word">Nevaeh</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -469,32 +352,29 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <p class="eyebrow">Mobile coffee cart</p>
-        <div class="hero-grid">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Mobile coffee cart</p>
           <h1 id="hero-title">
-            <span class="mega">Coffee<br><span class="outline">cart.</span></span>
+            Coffee<br>cart.
             <em>Pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.</em>
           </h1>
-          <figure class="sticker-wrap">
-            <img src="sticker.png" alt="" width="701" height="900" fetchpriority="high">
-            <p class="stamp">Est.<br>2024</p>
-          </figure>
-          <div class="hero-foot">
-            <p class="hero-copy">Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud.</p>
-            <div class="actions">
-              <a class="button" href="#pop-ups">Find pop-ups</a>
-              <a class="button alt" href="#drinks">The drinks</a>
-            </div>
+          <p class="hero-copy">Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud.</p>
+          <div class="actions">
+            <a class="button" href="#pop-ups">Find pop-ups</a>
+            <a class="button alt" href="#drinks">The drinks</a>
           </div>
         </div>
+        <figure class="brand-panel">
+          <img src="mark.png" alt="" width="188" height="240" fetchpriority="high">
+        </figure>
       </div>
     </section>
 
     <section class="drinks" id="drinks" aria-labelledby="drinks-title">
       <div class="wrap">
         <p class="eyebrow">On the cart</p>
-        <h2 id="drinks-title"><span class="mega">The drinks.</span></h2>
+        <h2 id="drinks-title">The drinks.</h2>
         <ul class="menu">
           <li>
             <h3>Honey Vanilla Latte</h3>
@@ -519,9 +399,7 @@
     <section class="find-us" id="pop-ups" aria-labelledby="find-title">
       <div class="wrap">
         <p class="eyebrow">Kissimmee · Orlando · Saint Cloud</p>
-        <h2 id="find-title">
-          <span class="mega">Follow<br><span class="outline">the cart.</span></span>
-        </h2>
+        <h2 id="find-title">Follow<br>the cart.</h2>
         <p class="find-copy">Upcoming pop-ups are posted on Instagram and Threads. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
         <div class="actions">
           <a class="button" href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
@@ -535,18 +413,18 @@
   <footer>
     <div class="wrap">
       <p class="footer-brand">
-        <img src="mark.png" alt="" width="188" height="240">
+        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
         Nevaeh Coffee Company
       </p>
       <div class="footer-row">
-      <p class="footer-meta">
-        <a href="mailto:info@nevaeh-coffee.com">info@nevaeh-coffee.com</a>
-        <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
-      </p>
-      <p class="footer-social">
-        <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-        <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
-      </p>
+        <p class="footer-meta">
+          <a href="mailto:info@nevaeh-coffee.com">info@nevaeh-coffee.com</a>
+          <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
+        </p>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+        </p>
       </div>
     </div>
   </footer>
