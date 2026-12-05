@@ -1,0 +1,31 @@
+# Nevaeh Coffee Company
+
+> Nevaeh is a mobile coffee cart pouring espresso drinks and specialty lattes at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida. Contact: info@nevaeh-coffee.com. Social: @tastenevaeh on Instagram, Threads, and TikTok.
+
+Base URL: https://nevaeh-coffee.com/
+
+Nevaeh (heaven spelled backward) is a pop-up coffee cart, not a brick-and-mortar café. The cart serves espresso drinks at markets, storefronts, churches, and community gatherings across Central Florida. Upcoming locations are posted on Instagram, Threads, and TikTok. Hosting inquiries go to info@nevaeh-coffee.com. The public site does not list prices, hours, venues, or a fixed street address.
+
+### Service area
+
+- Kissimmee, Florida
+- Orlando, Florida
+- Saint Cloud, Florida
+
+### Signature drinks
+
+- Honey Vanilla Latte
+- Maple Pancake Shaken Espresso
+- Pumpkin Spiced Latte
+- Tiramisu Latte
+- Strawberry Matcha
+
+## Pages
+
+- [Site overview](index.md): Full landing-page content in markdown — brand, drinks, service area, and contact links
+- [Home](/): Canonical HTML landing page
+
+## Discoverability
+
+- [robots.txt](robots.txt): Crawler access rules
+- [sitemap.xml](sitemap.xml): Canonical URL and primary images

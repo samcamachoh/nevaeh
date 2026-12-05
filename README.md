@@ -17,19 +17,30 @@ The visual direction is a quiet specialty-coffee page: warm white, plum `#834a65
 | File | Purpose |
 | --- | --- |
 | `index.html` | The complete site, including styles and structured data |
-| `mark.png` | Header and footer mark, cropped from `Nevaeh (1).png` |
+| `index.md` | Markdown mirror of the home page for AI agents |
+| `llms.txt` | Concise AI/agent site index (llms.txt spec) |
+| `mark-plum.png` | Header and footer N mark |
+| `mark.png` | Legacy mark crop from `Nevaeh (1).png` |
 | `sticker.png` | Hero sticker, cropped from `Nevaeh.png` |
 | `grain.png` | Tiled noise texture |
+| `strawberry-matcha.jpg` | Drink photo on the menu |
 | `N Responsive.jpg` | Legacy responsive mark (truncated file, not used on the page) |
-| `og-image.png` | Existing social sharing image |
+| `og-image.png` | Social sharing image |
 | `apple-touch-icon.png` | Home-screen icon |
-| `robots.txt` | Search crawler rules |
-| `sitemap.xml` | Canonical site URL |
+| `robots.txt` | Search and AI crawler rules |
+| `sitemap.xml` | Canonical site URL and images |
+| `vercel.json` | Legacy path rewrites and discovery Link headers |
 | `CNAME` | Custom domain configuration |
 
 ## Contact and schedule
 
-The public contact address is `info@nevaeh-coffee.com`. Upcoming pop-ups are on Instagram and Threads. The page does not list dates, venues, prices, or hours.
+The public contact address is `info@nevaeh-coffee.com`. Upcoming pop-ups are on Instagram, Threads, and TikTok (`@tastenevaeh`). The page does not list dates, venues, prices, or hours.
+
+## SEO and AI discoverability
+
+- HTML meta, Open Graph, Twitter cards, and Schema.org JSON-LD live in `index.html`
+- `/llms.txt` gives AI agents a short site overview (llms.txt v2.1)
+- `/index.md` is the markdown mirror of the home page (`rel="alternate"` + `rel="describedby"`)
 
 ## Deployment
 
