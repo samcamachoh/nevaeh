@@ -10,7 +10,7 @@ A focused, static landing page for Nevaeh — a mobile coffee cart at pop-ups in
 
 The site is intentionally lightweight: one HTML file, no build step, no embedded forms, and no client-side JavaScript. Display type loads from Google Fonts.
 
-The visual direction is a quiet specialty-coffee page: warm white, plum `#834a65`, and a deep plum-black for text. Cormorant Garamond for headlines, Outfit for body and small caps. The N mark sits in white on a plum block. `mark.png` is cropped from `Nevaeh (1).png`. `nevaeh-logo.png` and `N Responsive.jpg` in the repo are truncated and do not decode, so the page does not reference them.
+The visual direction is a quiet specialty-coffee page: warm white, plum `#834a65`, and a deep plum-black for text. Outfit throughout, with a heavier weight for headlines. The N mark is plum on a transparent background. `mark.png` is cropped from `Nevaeh (1).png`. `nevaeh-logo.png` and `N Responsive.jpg` in the repo are truncated and do not decode, so the page does not reference them.
 
 ## Files
 
