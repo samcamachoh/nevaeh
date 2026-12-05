@@ -1,11 +1,12 @@
 # Nevaeh Coffee Company
 
-A focused, static landing page for Nevaeh — a mobile coffee cart appearing at pop-ups across Central Florida.
+A focused, static landing page for Nevaeh — a mobile coffee cart at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.
 
 ## Site structure
 
-- A direct introduction to the coffee cart
-- A pop-up schedule message and contact link for prospective hosts
+- The coffee cart and the three cities, up front
+- A short list of the drinks on the cart
+- Instagram, Threads, and email for upcoming pop-ups and hosting
 
 The site is intentionally lightweight: one HTML file, no build step, no embedded forms, and no client-side JavaScript. Display type loads from Google Fonts.
 
@@ -28,7 +29,7 @@ The visual direction is a high-contrast street poster: near-black espresso, warm
 
 ## Contact and schedule
 
-The public contact address is `info@nevaeh-coffee.com`. The page currently says that the first pop-up dates are coming soon. Replace that message with confirmed locations and dates when the schedule is ready.
+The public contact address is `info@nevaeh-coffee.com`. Upcoming pop-ups are on Instagram and Threads. The page does not list dates, venues, prices, or hours.
 
 ## Deployment
 

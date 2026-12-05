@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nevaeh Coffee Company | Central Florida Pop-Ups</title>
-  <meta name="description" content="Nevaeh is a mobile coffee cart serving espresso drinks at pop-ups across Central Florida.">
+  <title>Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud</title>
+  <meta name="description" content="Nevaeh is a mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
   <link rel="canonical" href="https://nevaeh-coffee.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#c45cff">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nevaeh Coffee Company">
   <meta property="og:url" content="https://nevaeh-coffee.com/">
-  <meta property="og:title" content="Nevaeh Coffee Company | Central Florida Pop-Ups">
-  <meta property="og:description" content="A mobile coffee cart serving espresso drinks at pop-ups across Central Florida.">
+  <meta property="og:title" content="Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud">
+  <meta property="og:description" content="A mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
   <meta property="og:image" content="https://nevaeh-coffee.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nevaeh Coffee Company | Central Florida Pop-Ups">
-  <meta name="twitter:description" content="A mobile coffee cart serving espresso drinks at pop-ups across Central Florida.">
+  <meta name="twitter:title" content="Nevaeh Coffee Company | Pop-Ups in Kissimmee, Orlando &amp; Saint Cloud">
+  <meta name="twitter:description" content="A mobile coffee cart pouring espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.">
   <meta name="twitter:image" content="https://nevaeh-coffee.com/og-image.png">
   <link rel="icon" href="/apple-touch-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -27,7 +27,6 @@
     :root{
       --ink:#110c0e;
       --paper:#f3eee6;
-      --card:#fffaf3;
       --cream:#f6f1e8;
       --plum:#7e22ce;
       --punch:#c45cff;
@@ -66,7 +65,7 @@
     img{display:block;max-width:100%;height:auto}
     a{color:inherit}
     p{text-wrap:pretty}
-    .wrap{width:min(1280px,calc(100% - 40px));margin-inline:auto}
+    .wrap{width:min(1080px,calc(100% - 40px));margin-inline:auto}
     .skip{
       position:absolute;
       left:12px;
@@ -99,17 +98,11 @@
       color:var(--ink);
       border-bottom:2px solid var(--ink);
     }
-    .marquee.plum{
-      background:var(--plum);
-      color:var(--cream);
-      border-top:2px solid var(--ink);
-    }
     .marquee-track{
       display:flex;
       width:max-content;
-      animation:ticker 36s linear infinite;
+      animation:ticker 32s linear infinite;
     }
-    .marquee.reverse .marquee-track{animation-direction:reverse}
     .marquee span{
       padding:11px 0 8px;
       font-family:var(--display);
@@ -162,9 +155,9 @@
       text-decoration-color:rgba(246,241,232,.4);
     }
     .nav-links a:hover{color:var(--punch);text-decoration-color:var(--punch)}
-    .hero{padding:28px 0 72px}
+    .hero{padding:48px 0 88px}
     .eyebrow{
-      margin:0 0 18px;
+      margin:0 0 22px;
       font-family:var(--mono);
       font-size:.8rem;
       font-weight:700;
@@ -174,12 +167,12 @@
     }
     .hero-grid{
       display:grid;
-      grid-template-columns:minmax(0,1fr) min(380px,34vw);
+      grid-template-columns:minmax(0,1fr) min(280px,28vw);
       grid-template-areas:
         "title sticker"
         "foot sticker";
-      column-gap:28px;
-      row-gap:28px;
+      column-gap:48px;
+      row-gap:36px;
       align-items:center;
     }
     h1,h2{margin:0;font-weight:400;text-wrap:balance}
@@ -188,43 +181,37 @@
     .mega{
       display:block;
       font-family:var(--display);
-      font-size:clamp(4.6rem,20vw,11rem);
-      line-height:.8;
+      font-size:clamp(4.4rem,18vw,9rem);
+      line-height:.82;
       letter-spacing:.01em;
       text-transform:uppercase;
     }
-    h1 .mega{font-size:clamp(4.6rem,25cqi,16rem)}
-    .outline{
-      color:var(--cream);
-    }
+    h1 .mega{font-size:clamp(4.8rem,22cqi,12rem)}
+    .outline{color:var(--cream)}
     @supports (-webkit-text-stroke:1px #fff){
       .outline{
         color:var(--ink);
         -webkit-text-stroke:max(2px,.02em) var(--cream);
       }
-      .signatures .outline{
-        color:var(--paper);
-        -webkit-text-stroke-color:var(--ink);
-      }
     }
     h1 em,h2 em{
       display:block;
-      margin-top:.14em;
+      margin:0.22em 0 0;
+      max-width:16em;
       font-family:var(--serif);
       font-style:italic;
       font-weight:400;
-      font-size:clamp(2.15rem,7.2cqi,5.35rem);
-      line-height:.95;
+      font-size:clamp(1.85rem,3.1vw,2.85rem);
+      line-height:1.08;
       letter-spacing:-.03em;
       color:var(--punch);
     }
-    h1 em{margin-left:clamp(.4rem,8cqi,4.5rem)}
     .sticker-wrap{
       grid-area:sticker;
       position:relative;
       margin:0;
       justify-self:end;
-      width:100%;
+      width:min(100%,260px);
       transform:rotate(-6deg);
     }
     .sticker-wrap img{
@@ -235,8 +222,8 @@
     }
     .stamp{
       position:absolute;
-      left:10px;
-      bottom:18px;
+      left:8px;
+      bottom:16px;
       margin:0;
       padding:9px 10px 8px;
       background:var(--punch);
@@ -257,15 +244,16 @@
       display:flex;
       flex-direction:column;
       align-items:flex-start;
-      gap:22px;
+      gap:28px;
+      max-width:36rem;
     }
-    .hero-copy,.find-copy,.lede{
+    .hero-copy,.find-copy{
       margin:0;
-      max-width:38rem;
-      font-size:1.05rem;
-      line-height:1.65;
+      max-width:36rem;
+      font-size:1.08rem;
+      line-height:1.7;
+      color:var(--muted);
     }
-    .hero-copy,.find-copy{color:var(--muted)}
     .actions{display:flex;flex-wrap:wrap;gap:14px}
     .button{
       min-height:52px;
@@ -288,149 +276,74 @@
       background:var(--cream);
       box-shadow:5px 5px 0 var(--punch);
     }
-    .signatures{
+    .drinks{
       background:var(--paper);
       color:var(--ink);
-      padding:clamp(72px,9vw,120px) 0 clamp(84px,10vw,140px);
+      padding:clamp(88px,12vw,140px) 0;
     }
-    .signatures .eyebrow{color:var(--plum)}
-    .section-head{max-width:1100px}
-    .section-head h2 .mega{font-size:clamp(3.8rem,16cqi,10.5rem)}
-    .signatures h2 em{color:var(--plum);margin-left:clamp(.2rem,4cqi,3rem)}
-    .lede{margin-top:22px;color:var(--muted-ink);max-width:40rem}
-    .recipe-grid{
+    .drinks .eyebrow{color:var(--plum)}
+    .drinks h2 .mega{font-size:clamp(3.6rem,10vw,6.5rem)}
+    .menu{
+      list-style:none;
+      margin:56px 0 0;
+      padding:0;
+      border-bottom:2px solid var(--ink);
+    }
+    .menu li{
       display:grid;
-      grid-template-columns:1.15fr .85fr;
-      gap:34px 28px;
-      margin-top:clamp(48px,6vw,72px);
-      align-items:start;
+      grid-template-columns:minmax(14rem,.85fr) minmax(0,1.15fr);
+      gap:8px 48px;
+      align-items:baseline;
+      padding:32px 0;
+      border-top:2px solid var(--ink);
     }
-    .recipe-card{
-      background:var(--card);
-      color:var(--ink);
-      border:2px solid var(--ink);
-      box-shadow:8px 8px 0 var(--plum);
-      padding:22px 22px 18px;
-    }
-    .recipe-number{
-      display:inline-block;
-      margin:0 0 14px;
-      padding:6px 8px 5px;
-      background:var(--punch);
-      color:var(--ink);
-      font-family:var(--mono);
-      font-size:.75rem;
-      font-weight:700;
-      letter-spacing:.14em;
-      text-transform:uppercase;
-    }
-    .recipe-card h3{
+    .menu h3{
       margin:0;
-      max-width:16ch;
       font-family:var(--display);
       font-weight:400;
-      font-size:clamp(2.5rem,4vw,4.15rem);
-      line-height:.86;
+      font-size:clamp(2rem,4vw,3.1rem);
+      line-height:.9;
       letter-spacing:.02em;
       text-transform:uppercase;
     }
-    .recipe-note{
-      max-width:46ch;
-      margin:14px 0 0;
+    .menu p{
+      margin:0;
+      max-width:42rem;
       color:var(--muted-ink);
-      font-size:.98rem;
-      line-height:1.55;
-    }
-    .ingredients{
-      list-style:none;
-      margin:20px 0 0;
-      padding:0;
-    }
-    .ingredients li{
-      display:flex;
-      align-items:baseline;
-      justify-content:space-between;
-      gap:16px;
-      padding:9px 0;
-      border-bottom:1px dashed rgba(17,12,14,.35);
-      font-family:var(--mono);
-      font-size:.82rem;
-      letter-spacing:.01em;
-    }
-    .ingredients span{color:var(--muted-ink)}
-    .ingredients strong{
-      font-weight:700;
-      letter-spacing:.06em;
-      text-align:right;
-      text-transform:uppercase;
-      white-space:nowrap;
-    }
-    .recipe-method{
-      margin:16px 0 0;
-      padding:12px 12px 13px;
-      background:var(--ink);
-      color:var(--cream);
-      font-size:.9rem;
-      line-height:1.5;
-    }
-    .recipe-method strong{
-      display:block;
-      margin-bottom:4px;
-      color:var(--punch);
-      font-family:var(--mono);
-      font-size:.72rem;
-      font-weight:700;
-      letter-spacing:.14em;
-      text-transform:uppercase;
+      font-size:1.02rem;
+      line-height:1.6;
     }
     .find-us{
-      position:relative;
-      overflow:hidden;
-      padding:clamp(80px,10vw,130px) 0 clamp(88px,11vw,140px);
+      padding:clamp(96px,12vw,150px) 0;
       background:var(--ink);
       color:var(--cream);
     }
-    .find-bg{
-      position:absolute;
-      z-index:0;
-      right:-.04em;
-      bottom:-.08em;
-      margin:0;
-      font-family:var(--display);
-      font-size:clamp(7rem,24vw,20rem);
-      line-height:.75;
-      letter-spacing:.02em;
-      text-transform:uppercase;
-      color:transparent;
-      -webkit-text-stroke:2px rgba(196,92,255,.4);
-      pointer-events:none;
-      user-select:none;
-    }
-    .find-layout{position:relative;z-index:1}
-    .find-us h2 .mega{font-size:clamp(4rem,16cqi,11rem)}
-    .find-copy{margin-top:22px}
-    .find-us .actions{margin-top:28px}
+    .find-us h2{max-width:14ch}
+    .find-us h2 .mega{font-size:clamp(4rem,12vw,7.5rem)}
+    .find-copy{margin-top:28px}
+    .find-us .actions{margin-top:36px}
     footer{
       background:var(--plum);
       color:var(--cream);
-      padding:28px 0 36px;
+      padding:40px 0 32px;
     }
-    .footer-brand{display:flex;align-items:flex-end;gap:14px}
-    .footer-brand img{width:46px;height:58px;object-fit:contain}
-    .footer-display{
-      margin:0;
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin:0 0 18px;
       font-family:var(--display);
-      font-size:clamp(5.2rem,16vw,11rem);
-      line-height:.78;
-      letter-spacing:.03em;
+      font-size:clamp(2rem,4vw,2.6rem);
+      letter-spacing:.08em;
+      line-height:1;
       text-transform:uppercase;
     }
+    .footer-brand img{width:36px;height:46px;object-fit:contain}
     .footer-row{
       display:flex;
       flex-wrap:wrap;
       justify-content:space-between;
-      gap:14px 28px;
-      margin-top:18px;
+      gap:8px 28px;
       padding-top:16px;
       border-top:1px solid rgba(246,241,232,.4);
       font-family:var(--mono);
@@ -438,11 +351,10 @@
       letter-spacing:.06em;
       text-transform:uppercase;
     }
-    .footer-copy{margin:0}
     .footer-meta,.footer-social{
       display:flex;
       flex-wrap:wrap;
-      gap:8px 14px;
+      gap:8px 16px;
       margin:0;
     }
     .footer-row a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
@@ -453,42 +365,36 @@
     footer :focus-visible{outline-color:var(--cream)}
     ::selection{background:var(--punch);color:var(--ink)}
     @media(min-width:901px){
-      .wrap{width:min(1200px,calc(100% - 128px))}
-      .recipe-card:nth-child(odd){transform:rotate(-.55deg)}
-      .recipe-card:nth-child(even){transform:rotate(.6deg);margin-top:34px}
+      .wrap{width:min(1080px,calc(100% - 128px))}
     }
     @media(max-width:900px){
-      .hero{padding:22px 0 56px}
+      .hero{padding:36px 0 64px}
       .hero-grid{
         grid-template-columns:1fr;
         grid-template-areas:
           "title"
           "foot"
           "sticker";
-        row-gap:22px;
+        row-gap:28px;
       }
-      .sticker-wrap{width:min(210px,62vw);margin:6px 16px 0 auto}
-      .recipe-grid{grid-template-columns:1fr;gap:22px}
-      h1 em{margin-left:.35rem}
+      .sticker-wrap{width:min(180px,52vw);margin:8px 12px 0 auto}
     }
     @media(max-width:640px){
-      .wrap{width:min(1280px,calc(100% - 32px))}
+      .wrap{width:min(1080px,calc(100% - 36px))}
       .nav{align-items:flex-start;flex-direction:column;gap:2px;padding:12px 0 8px}
       .nav-links{width:100%;justify-content:space-between;gap:8px}
       .actions{width:100%}
       .button{flex:1 1 100%}
-      .footer-brand{align-items:center}
-      .find-bg{font-size:42vw}
+      .menu li{grid-template-columns:1fr;gap:10px;padding:28px 0}
+      .footer-row{align-items:flex-start;flex-direction:column}
     }
     @media(hover:hover) and (prefers-reduced-motion:no-preference){
-      .button,.recipe-card,.sticker-wrap,.hero .outline{transition:transform .2s ease,box-shadow .2s ease,color .25s ease,background .2s ease}
+      .button,.sticker-wrap{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
       .button:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--cream)}
       .button.alt:hover{box-shadow:9px 9px 0 var(--punch)}
       .button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--cream)}
       .marquee:hover .marquee-track{animation-play-state:paused}
       .sticker-wrap:hover{transform:rotate(-2deg) scale(1.02)}
-      .hero:hover .outline{color:var(--blush)}
-      .recipe-card:hover{transform:rotate(0deg) translate(-4px,-4px);box-shadow:12px 12px 0 var(--punch)}
     }
     @supports(animation-timeline:scroll()){
       @media(prefers-reduced-motion:no-preference){
@@ -514,8 +420,8 @@
       .marquee span{white-space:normal;text-align:center;padding:12px 16px}
     }
     @media(forced-colors:active){
-      body::before,.find-bg{display:none}
-      .button,.recipe-card,.stamp,.marquee,.sticker-wrap img{border:1px solid ButtonText;box-shadow:none}
+      body::before{display:none}
+      .button,.stamp,.marquee,.sticker-wrap img{border:1px solid ButtonText;box-shadow:none}
       .outline{color:CanvasText;-webkit-text-stroke:0}
     }
   </style>
@@ -526,9 +432,13 @@
     "name":"Nevaeh Coffee Company",
     "url":"https://nevaeh-coffee.com/",
     "email":"info@nevaeh-coffee.com",
-    "description":"A mobile coffee cart serving espresso drinks at pop-ups across Central Florida.",
+    "description":"A mobile coffee cart pouring espresso drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.",
     "servesCuisine":["Coffee","Espresso"],
-    "areaServed":{"@type":"AdministrativeArea","name":"Central Florida"},
+    "areaServed":[
+      {"@type":"City","name":"Kissimmee","containedInPlace":{"@type":"State","name":"Florida"}},
+      {"@type":"City","name":"Orlando","containedInPlace":{"@type":"State","name":"Florida"}},
+      {"@type":"City","name":"Saint Cloud","containedInPlace":{"@type":"State","name":"Florida"}}
+    ],
     "image":"https://nevaeh-coffee.com/og-image.png"
   }
   </script>
@@ -538,8 +448,8 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>Nevaeh Coffee Co ✦ Mobile cart ✦ Central Florida ✦ Espresso drinks ✦ Pop-ups ✦ Est. 2024 ✦ Markets ✦ Gatherings ✦&nbsp;</span>
-      <span>Nevaeh Coffee Co ✦ Mobile cart ✦ Central Florida ✦ Espresso drinks ✦ Pop-ups ✦ Est. 2024 ✦ Markets ✦ Gatherings ✦&nbsp;</span>
+      <span>Kissimmee ✦ Orlando ✦ Saint Cloud ✦ Pop-up coffee cart ✦ Espresso ✦ Florida ✦&nbsp;</span>
+      <span>Kissimmee ✦ Orlando ✦ Saint Cloud ✦ Pop-up coffee cart ✦ Espresso ✦ Florida ✦&nbsp;</span>
     </div>
   </div>
 
@@ -550,8 +460,8 @@
         <span class="word">Nevaeh</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#signatures">Drinks</a>
-        <a href="#find-us">Find the cart</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#pop-ups">Pop-ups</a>
         <a href="mailto:info@nevaeh-coffee.com">Contact</a>
       </nav>
     </div>
@@ -560,110 +470,59 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <p class="eyebrow">Mobile coffee cart · Central Florida</p>
+        <p class="eyebrow">Mobile coffee cart</p>
         <div class="hero-grid">
           <h1 id="hero-title">
-            <span class="mega">Good<br><span class="outline">coffee.</span></span>
-            <em>Here and there.</em>
+            <span class="mega">Coffee<br><span class="outline">cart.</span></span>
+            <em>Pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.</em>
           </h1>
           <figure class="sticker-wrap">
             <img src="sticker.png" alt="" width="701" height="900" fetchpriority="high">
             <p class="stamp">Est.<br>2024</p>
           </figure>
           <div class="hero-foot">
-            <p class="hero-copy">Nevaeh is a coffee cart built for pop-ups. Find us pouring espresso drinks at markets, community gatherings, and special locations across Central Florida.</p>
+            <p class="hero-copy">Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud.</p>
             <div class="actions">
-              <a class="button" href="#find-us">Find the cart</a>
-              <a class="button alt" href="#signatures">Signature drinks</a>
+              <a class="button" href="#pop-ups">Find pop-ups</a>
+              <a class="button alt" href="#drinks">The drinks</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="marquee plum reverse" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Honey Vanilla Latte ✦ Maple Pancake Shaken Espresso ✦ Pumpkin Spiced Latte ✦ Tiramisu Latte ✦&nbsp;</span>
-        <span>Honey Vanilla Latte ✦ Maple Pancake Shaken Espresso ✦ Pumpkin Spiced Latte ✦ Tiramisu Latte ✦&nbsp;</span>
-      </div>
-    </div>
-
-    <section class="signatures" id="signatures" aria-labelledby="sig-title">
+    <section class="drinks" id="drinks" aria-labelledby="drinks-title">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Our signature recipes</p>
-          <h2 id="sig-title">
-            <span class="mega">Four<br><span class="outline">drinks.</span></span>
-            <em>One beautiful ritual.</em>
-          </h2>
-          <p class="lede">Every Nevaeh signature starts with a double shot and a little imagination. These are the cups we come back to—layered, balanced, and made to feel like a treat.</p>
-        </div>
-
-        <div class="recipe-grid">
-          <article class="recipe-card">
-            <p class="recipe-number">Signature 01</p>
+        <p class="eyebrow">On the cart</p>
+        <h2 id="drinks-title"><span class="mega">The drinks.</span></h2>
+        <ul class="menu">
+          <li>
             <h3>Honey Vanilla Latte</h3>
-            <p class="recipe-note">Floral honey and soft vanilla round out a rich double shot without hiding the coffee.</p>
-            <ul class="ingredients" aria-label="Honey Vanilla Latte ingredients">
-              <li><span>Espresso</span><strong>2 shots</strong></li>
-              <li><span>Honey-vanilla syrup</span><strong>1 tbsp</strong></li>
-              <li><span>Milk of choice</span><strong>8 oz</strong></li>
-            </ul>
-            <p class="recipe-method"><strong>Make it</strong> Stir syrup into espresso, then finish with steamed milk or pour over ice with cold milk.</p>
-          </article>
-
-          <article class="recipe-card">
-            <p class="recipe-number">Signature 02</p>
+            <p>Floral honey and soft vanilla round out a rich double shot without hiding the coffee.</p>
+          </li>
+          <li>
             <h3>Maple Pancake Shaken Espresso</h3>
-            <p class="recipe-note">Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.</p>
-            <ul class="ingredients" aria-label="Maple Pancake Shaken Espresso ingredients">
-              <li><span>Espresso</span><strong>2 shots</strong></li>
-              <li><span>Pure maple syrup</span><strong>1 tbsp</strong></li>
-              <li><span>Vanilla &amp; cinnamon</span><strong>A touch</strong></li>
-              <li><span>Oat milk</span><strong>4 oz</strong></li>
-            </ul>
-            <p class="recipe-method"><strong>Make it</strong> Shake espresso, maple, vanilla, cinnamon, and ice until frothy; pour and top with oat milk.</p>
-          </article>
-
-          <article class="recipe-card">
-            <p class="recipe-number">Signature 03</p>
+            <p>Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.</p>
+          </li>
+          <li>
             <h3>Pumpkin Spiced Latte</h3>
-            <p class="recipe-note">Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.</p>
-            <ul class="ingredients" aria-label="Pumpkin Spiced Latte ingredients">
-              <li><span>Espresso</span><strong>2 shots</strong></li>
-              <li><span>Pumpkin spice sauce</span><strong>1½ tbsp</strong></li>
-              <li><span>Milk of choice</span><strong>8 oz</strong></li>
-              <li><span>Pumpkin pie spice</span><strong>To finish</strong></li>
-            </ul>
-            <p class="recipe-method"><strong>Make it</strong> Blend sauce with espresso, add steamed milk, and finish with a dusting of pumpkin pie spice.</p>
-          </article>
-
-          <article class="recipe-card">
-            <p class="recipe-number">Signature 04</p>
+            <p>Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.</p>
+          </li>
+          <li>
             <h3>Tiramisu Latte</h3>
-            <p class="recipe-note">Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
-            <ul class="ingredients" aria-label="Tiramisu Latte ingredients">
-              <li><span>Espresso</span><strong>2 shots</strong></li>
-              <li><span>Vanilla syrup</span><strong>1 tbsp</strong></li>
-              <li><span>Milk of choice</span><strong>6 oz</strong></li>
-              <li><span>Mascarpone cold foam</span><strong>2 oz</strong></li>
-              <li><span>Cocoa powder</span><strong>To finish</strong></li>
-            </ul>
-            <p class="recipe-method"><strong>Make it</strong> Combine espresso, vanilla, and milk; crown with mascarpone cold foam and a fine cocoa dusting.</p>
-          </article>
-        </div>
+            <p>Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="find-us" id="find-us" aria-labelledby="find-title">
-      <p class="find-bg" aria-hidden="true">Pop-up</p>
-      <div class="wrap find-layout">
-        <p class="eyebrow">Coming to a pop-up near you</p>
+    <section class="find-us" id="pop-ups" aria-labelledby="find-title">
+      <div class="wrap">
+        <p class="eyebrow">Kissimmee · Orlando · Saint Cloud</p>
         <h2 id="find-title">
           <span class="mega">Follow<br><span class="outline">the cart.</span></span>
-          <em>Dates are on the way.</em>
         </h2>
-        <p class="find-copy">We’re getting our first pop-up schedule ready. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
+        <p class="find-copy">Upcoming pop-ups are posted on Instagram and Threads. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
         <div class="actions">
           <a class="button" href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
           <a class="button alt" href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
@@ -675,20 +534,19 @@
 
   <footer>
     <div class="wrap">
-      <div class="footer-brand">
+      <p class="footer-brand">
         <img src="mark.png" alt="" width="188" height="240">
-        <p class="footer-display">Nevaeh</p>
-      </div>
+        Nevaeh Coffee Company
+      </p>
       <div class="footer-row">
-        <p class="footer-copy">Nevaeh Coffee Company</p>
-        <p class="footer-meta">
-          <a href="mailto:info@nevaeh-coffee.com">info@nevaeh-coffee.com</a>
-          <span>Central Florida · Est. 2024</span>
-        </p>
-        <p class="footer-social">
-          <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
-        </p>
+      <p class="footer-meta">
+        <a href="mailto:info@nevaeh-coffee.com">info@nevaeh-coffee.com</a>
+        <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
+      </p>
+      <p class="footer-social">
+        <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+      </p>
       </div>
     </div>
   </footer>
