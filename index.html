@@ -101,13 +101,11 @@
       min-height:48px;
     }
     .mark{
-      display:grid;
-      place-items:center;
-      width:42px;
-      height:42px;
-      background:var(--plum);
+      display:block;
+      width:30px;
+      height:38px;
     }
-    .mark img{width:26px;height:32px;object-fit:contain}
+    .mark img{width:100%;height:100%;object-fit:contain}
     .word{
       font-family:var(--serif);
       font-weight:500;
@@ -195,13 +193,9 @@
     .brand-panel{
       margin:0;
       justify-self:end;
-      width:min(100%,260px);
-      aspect-ratio:1;
-      display:grid;
-      place-items:center;
-      background:var(--plum);
+      width:min(100%,210px);
     }
-    .brand-panel img{width:68%;height:auto}
+    .brand-panel img{width:100%;height:auto}
     .drinks{
       background:var(--white);
       padding:clamp(88px,11vw,132px) 0;
@@ -289,7 +283,7 @@
     }
     @media(max-width:800px){
       .hero-grid{grid-template-columns:1fr;gap:40px}
-      .brand-panel{justify-self:start;width:min(200px,56vw)}
+      .brand-panel{justify-self:start;width:min(160px,46vw)}
     }
     @media(max-width:640px){
       .wrap{width:min(1080px,calc(100% - 40px))}
@@ -312,7 +306,7 @@
       *,*::before,*::after{transition:none !important}
     }
     @media(forced-colors:active){
-      .button,.brand-panel,.mark{border:1px solid ButtonText}
+      .button{border:1px solid ButtonText}
     }
   </style>
   <script type="application/ld+json">
@@ -329,7 +323,12 @@
       {"@type":"City","name":"Orlando","containedInPlace":{"@type":"State","name":"Florida"}},
       {"@type":"City","name":"Saint Cloud","containedInPlace":{"@type":"State","name":"Florida"}}
     ],
-    "image":"https://nevaeh-coffee.com/og-image.png"
+    "image":"https://nevaeh-coffee.com/og-image.png",
+    "sameAs":[
+      "https://www.instagram.com/tastenevaeh",
+      "https://www.threads.net/@tastenevaeh",
+      "https://www.tiktok.com/@tastenevaeh"
+    ]
   }
   </script>
 </head>
@@ -339,7 +338,7 @@
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="/">
-        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
+        <span class="mark"><img src="mark-plum.png" alt="" width="188" height="240"></span>
         <span class="word">Nevaeh</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -366,7 +365,7 @@
           </div>
         </div>
         <figure class="brand-panel">
-          <img src="mark.png" alt="" width="188" height="240" fetchpriority="high">
+          <img src="mark-plum.png" alt="" width="188" height="240" fetchpriority="high">
         </figure>
       </div>
     </section>
@@ -400,10 +399,11 @@
       <div class="wrap">
         <p class="eyebrow">Kissimmee · Orlando · Saint Cloud</p>
         <h2 id="find-title">Follow<br>the cart.</h2>
-        <p class="find-copy">Upcoming pop-ups are posted on Instagram and Threads. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
+        <p class="find-copy">Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
         <div class="actions">
-          <a class="button" href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="button alt" href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button" href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button alt" href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button alt" href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
           <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
         </div>
       </div>
@@ -413,7 +413,7 @@
   <footer>
     <div class="wrap">
       <p class="footer-brand">
-        <span class="mark"><img src="mark.png" alt="" width="188" height="240"></span>
+        <span class="mark"><img src="mark-plum.png" alt="" width="188" height="240"></span>
         Nevaeh Coffee Company
       </p>
       <div class="footer-row">
@@ -422,8 +422,9 @@
           <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
         </p>
         <p class="footer-social">
-          <a href="https://www.instagram.com/wearenevaeh/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://www.threads.com/@wearenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
         </p>
       </div>
     </div>

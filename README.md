@@ -6,7 +6,7 @@ A focused, static landing page for Nevaeh — a mobile coffee cart at pop-ups in
 
 - The coffee cart and the three cities, up front
 - A short list of the drinks on the cart
-- Instagram, Threads, and email for upcoming pop-ups and hosting
+- Instagram, Threads, and TikTok (@tastenevaeh), plus email for hosting
 
 The site is intentionally lightweight: one HTML file, no build step, no embedded forms, and no client-side JavaScript. Display type loads from Google Fonts.
 
