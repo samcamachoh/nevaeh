@@ -87,17 +87,36 @@
     }
     .nav{
       min-height:76px;
-      display:flex;
+      display:grid;
+      grid-template-columns:48px 1fr 48px;
       align-items:center;
-      justify-content:space-between;
-      gap:24px;
     }
     .brand{
       display:flex;
       align-items:center;
+      justify-content:center;
       gap:12px;
       text-decoration:none;
       min-height:48px;
+    }
+    .menu-toggle{
+      width:48px;
+      height:48px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:0;
+      border:0;
+      background:transparent;
+      color:var(--plum);
+      cursor:pointer;
+    }
+    .menu-toggle-bars{
+      display:block;
+      width:20px;
+      height:2px;
+      background:currentColor;
+      box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor;
     }
     .mark{
       display:block;
@@ -112,18 +131,59 @@
       letter-spacing:-.02em;
       line-height:1;
     }
-    .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 22px}
-    .nav-links a{
+    .nav-panel{
+      position:fixed;
+      inset:0;
+      z-index:80;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:36px;
+      padding:28px clamp(28px,6vw,88px) 56px;
+      background:var(--cream);
+      color:var(--ink);
+      opacity:0;
+      visibility:hidden;
+      transform:translateY(-12px);
+      transition:opacity .28s ease,transform .28s ease,visibility .28s ease;
+    }
+    .nav-panel.is-open{opacity:1;visibility:visible;transform:none}
+    .nav-panel[hidden]{display:none}
+    .panel-bar{
+      position:absolute;
+      top:0;
+      left:0;
+      right:0;
+    }
+    .menu-close{
+      width:48px;
+      height:48px;
       display:inline-flex;
       align-items:center;
-      min-height:44px;
-      font-size:.72rem;
+      justify-content:center;
+      padding:0;
+      border:0;
+      background:transparent;
+      color:var(--plum);
+      font-family:var(--sans);
+      font-size:1.75rem;
+      font-weight:400;
+      line-height:1;
+      cursor:pointer;
+    }
+    .nav-panel nav{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+    .nav-panel nav a:not(.button){
+      display:inline-flex;
+      align-items:center;
+      min-height:52px;
+      font-size:clamp(2rem,4vw,3rem);
       font-weight:500;
-      letter-spacing:.18em;
-      text-transform:uppercase;
+      letter-spacing:-.03em;
       text-decoration:none;
     }
-    .nav-links a:hover{color:var(--plum)}
+    .nav-panel nav a:not(.button):hover{color:var(--plum)}
+    .nav-panel .button{margin-top:20px}
+    body.menu-open{overflow:hidden}
     .hero{padding:clamp(72px,10vw,120px) 0 clamp(88px,12vw,136px)}
     .eyebrow{
       margin:0 0 22px;
@@ -279,8 +339,6 @@
     }
     @media(max-width:640px){
       .wrap{width:min(1080px,calc(100% - 40px))}
-      .nav{align-items:flex-start;flex-direction:column;gap:0;padding:14px 0 8px}
-      .nav-links{width:100%;justify-content:space-between;gap:8px}
       .actions{width:100%}
       .button{flex:1 1 100%}
       .menu li{grid-template-columns:1fr;gap:8px;padding:28px 0}
@@ -329,17 +387,27 @@
 
   <header class="site-header">
     <div class="wrap nav">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+      </button>
       <a class="brand" href="/">
         <span class="mark"><img src="mark-plum.png" alt="" width="416" height="512"></span>
         <span class="word">Nevaeh</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#drinks">Drinks</a>
-        <a href="#pop-ups">Pop-ups</a>
-        <a href="mailto:info@nevaeh-coffee.com">Contact</a>
-      </nav>
+      <span class="nav-spacer" aria-hidden="true"></span>
     </div>
   </header>
+  <div id="site-menu" class="nav-panel" hidden>
+    <div class="wrap nav panel-bar">
+      <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav aria-label="Primary">
+      <a href="#drinks">Drinks</a>
+      <a href="#pop-ups">Pop-ups</a>
+      <a href="mailto:info@nevaeh-coffee.com">Contact</a>
+      <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
+    </nav>
+  </div>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
@@ -423,5 +491,65 @@
       </div>
     </div>
   </footer>
+<script>
+(function () {
+  var toggle = document.querySelector(".menu-toggle");
+  var panel = document.getElementById("site-menu");
+  var closeBtn = panel.querySelector(".menu-close");
+  var open = false;
+
+  function setOpen(next) {
+    open = next;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.classList.toggle("menu-open", open);
+    if (open) {
+      panel.hidden = false;
+      requestAnimationFrame(function () {
+        panel.classList.add("is-open");
+        closeBtn.focus();
+      });
+      return;
+    }
+    panel.classList.remove("is-open");
+    var hide = function () { panel.hidden = true; };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      hide();
+    } else {
+      panel.addEventListener("transitionend", function done(event) {
+        if (event.target !== panel || event.propertyName !== "opacity" || open) return;
+        panel.removeEventListener("transitionend", done);
+        hide();
+      });
+    }
+    toggle.focus();
+  }
+
+  toggle.addEventListener("click", function () { setOpen(!open); });
+  closeBtn.addEventListener("click", function () { setOpen(false); });
+  panel.addEventListener("click", function (event) {
+    if (event.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (!open) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      setOpen(false);
+      return;
+    }
+    if (event.key !== "Tab") return;
+    var focusable = panel.querySelectorAll("button, a");
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>
