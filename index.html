@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Outfit:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <style>
     :root{
       --ink:#110c0e;
@@ -34,10 +34,8 @@
       --muted:#cbb8c2;
       --muted-ink:#4e4248;
       --tan:#cfa985;
-      --display:"Bebas Neue","Arial Narrow",Impact,sans-serif;
-      --serif:"Instrument Serif",Georgia,"Iowan Old Style",serif;
-      --sans:Outfit,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-      --mono:"Space Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+      --display:"Baloo 2",Nunito,ui-rounded,"Segoe UI",sans-serif;
+      --sans:Nunito,"Baloo 2",ui-rounded,"Segoe UI",sans-serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:96px;background:var(--ink)}
@@ -73,9 +71,10 @@
       z-index:90;
       background:var(--punch);
       color:var(--ink);
-      font-family:var(--mono);
-      font-size:.75rem;
-      letter-spacing:.08em;
+      font-family:var(--sans);
+      font-size:.8rem;
+      font-weight:800;
+      letter-spacing:.04em;
       text-transform:uppercase;
       text-decoration:none;
       padding:10px 12px;
@@ -106,9 +105,10 @@
     .marquee span{
       padding:11px 0 8px;
       font-family:var(--display);
-      font-size:clamp(1.35rem,2vw,1.7rem);
-      letter-spacing:.08em;
-      line-height:1;
+      font-weight:700;
+      font-size:clamp(1.15rem,1.7vw,1.45rem);
+      letter-spacing:.02em;
+      line-height:1.2;
       white-space:nowrap;
     }
     @keyframes ticker{to{transform:translateX(-50%)}}
@@ -136,8 +136,9 @@
     .brand img{width:38px;height:48px;object-fit:contain}
     .word{
       font-family:var(--display);
-      font-size:2rem;
-      letter-spacing:.12em;
+      font-weight:800;
+      font-size:1.85rem;
+      letter-spacing:.01em;
       line-height:1;
     }
     .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 20px}
@@ -145,9 +146,10 @@
       display:inline-flex;
       align-items:center;
       min-height:44px;
-      font-family:var(--mono);
-      font-size:.78rem;
-      letter-spacing:.08em;
+      font-family:var(--sans);
+      font-weight:800;
+      font-size:.92rem;
+      letter-spacing:.04em;
       text-transform:uppercase;
       text-decoration:underline;
       text-decoration-thickness:1px;
@@ -158,10 +160,10 @@
     .hero{padding:48px 0 88px}
     .eyebrow{
       margin:0 0 22px;
-      font-family:var(--mono);
-      font-size:.8rem;
-      font-weight:700;
-      letter-spacing:.16em;
+      font-family:var(--sans);
+      font-size:.82rem;
+      font-weight:800;
+      letter-spacing:.08em;
       text-transform:uppercase;
       color:var(--blush);
     }
@@ -175,18 +177,19 @@
       row-gap:36px;
       align-items:center;
     }
-    h1,h2{margin:0;font-weight:400;text-wrap:balance}
+    h1,h2{margin:0;font-weight:800;text-wrap:balance}
     h1{grid-area:title;container-type:inline-size}
     h2{container-type:inline-size}
     .mega{
       display:block;
       font-family:var(--display);
-      font-size:clamp(4.4rem,18vw,9rem);
-      line-height:.82;
-      letter-spacing:.01em;
+      font-weight:800;
+      font-size:clamp(3.2rem,11vw,6.4rem);
+      line-height:.95;
+      letter-spacing:-.02em;
       text-transform:uppercase;
     }
-    h1 .mega{font-size:clamp(4.8rem,22cqi,12rem)}
+    h1 .mega{font-size:clamp(3.4rem,13cqi,7.4rem)}
     .outline{color:var(--cream)}
     @supports (-webkit-text-stroke:1px #fff){
       .outline{
@@ -196,14 +199,14 @@
     }
     h1 em,h2 em{
       display:block;
-      margin:0.22em 0 0;
-      max-width:16em;
-      font-family:var(--serif);
-      font-style:italic;
-      font-weight:400;
-      font-size:clamp(1.85rem,3.1vw,2.85rem);
-      line-height:1.08;
-      letter-spacing:-.03em;
+      margin:.28em 0 0;
+      max-width:18em;
+      font-family:var(--display);
+      font-style:normal;
+      font-weight:700;
+      font-size:clamp(1.55rem,2.5vw,2.15rem);
+      line-height:1.2;
+      letter-spacing:-.02em;
       color:var(--punch);
     }
     .sticker-wrap{
@@ -230,11 +233,11 @@
       color:var(--ink);
       border:2px solid var(--ink);
       box-shadow:4px 4px 0 var(--ink);
-      font-family:var(--mono);
+      font-family:var(--sans);
       font-size:.72rem;
-      font-weight:700;
-      letter-spacing:.12em;
-      line-height:1.2;
+      font-weight:800;
+      letter-spacing:.04em;
+      line-height:1.25;
       text-align:center;
       text-transform:uppercase;
       transform:rotate(8deg);
@@ -267,9 +270,10 @@
       box-shadow:5px 5px 0 var(--cream);
       text-decoration:none;
       font-family:var(--display);
-      font-size:1.55rem;
-      letter-spacing:.06em;
-      line-height:1;
+      font-weight:700;
+      font-size:1.28rem;
+      letter-spacing:.01em;
+      line-height:1.1;
       text-transform:uppercase;
     }
     .button.alt{
@@ -282,7 +286,7 @@
       padding:clamp(88px,12vw,140px) 0;
     }
     .drinks .eyebrow{color:var(--plum)}
-    .drinks h2 .mega{font-size:clamp(3.6rem,10vw,6.5rem)}
+    .drinks h2 .mega{font-size:clamp(2.8rem,7vw,4.6rem)}
     .menu{
       list-style:none;
       margin:56px 0 0;
@@ -300,10 +304,10 @@
     .menu h3{
       margin:0;
       font-family:var(--display);
-      font-weight:400;
-      font-size:clamp(2rem,4vw,3.1rem);
-      line-height:.9;
-      letter-spacing:.02em;
+      font-weight:800;
+      font-size:clamp(1.65rem,2.6vw,2.25rem);
+      line-height:1.05;
+      letter-spacing:-.02em;
       text-transform:uppercase;
     }
     .menu p{
@@ -319,7 +323,7 @@
       color:var(--cream);
     }
     .find-us h2{max-width:14ch}
-    .find-us h2 .mega{font-size:clamp(4rem,12vw,7.5rem)}
+    .find-us h2 .mega{font-size:clamp(3.1rem,8vw,5.6rem)}
     .find-copy{margin-top:28px}
     .find-us .actions{margin-top:36px}
     footer{
@@ -333,8 +337,9 @@
       gap:12px;
       margin:0 0 18px;
       font-family:var(--display);
-      font-size:clamp(2rem,4vw,2.6rem);
-      letter-spacing:.08em;
+      font-weight:800;
+      font-size:clamp(1.7rem,3vw,2.2rem);
+      letter-spacing:-.01em;
       line-height:1;
       text-transform:uppercase;
     }
@@ -346,9 +351,10 @@
       gap:8px 28px;
       padding-top:16px;
       border-top:1px solid rgba(246,241,232,.4);
-      font-family:var(--mono);
-      font-size:.78rem;
-      letter-spacing:.06em;
+      font-family:var(--sans);
+      font-weight:700;
+      font-size:.9rem;
+      letter-spacing:.02em;
       text-transform:uppercase;
     }
     .footer-meta,.footer-social{
