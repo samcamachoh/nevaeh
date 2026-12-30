@@ -4,6 +4,8 @@
 
 Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud, Florida.
 
+We'll be open tomorrow, Thursday, December 31, from 3–9 PM at 1022 Carolina Ave, Saint Cloud, FL 34769.
+
 - Canonical site: [https://nevaeh-coffee.com/](https://nevaeh-coffee.com/)
 - Email: [info@nevaeh-coffee.com](mailto:info@nevaeh-coffee.com)
 - Instagram: [instagram.com/tastenevaeh](https://www.instagram.com/tastenevaeh)
@@ -39,6 +41,8 @@ Matcha topped with strawberry cold foam.
 
 ## Follow the cart
 
+Tomorrow, Thursday, December 31, we'll be open from 3–9 PM at 1022 Carolina Ave, Saint Cloud, FL 34769.
+
 Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at your market, storefront, church, or community gathering? Email [info@nevaeh-coffee.com](mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up) to host a pop-up.
 
 ## Facts for answers
@@ -52,4 +56,5 @@ Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at yo
 | Contact | info@nevaeh-coffee.com |
 | Social handle | @tastenevaeh |
 | Fixed address | None — locations rotate with pop-ups |
-| Prices / hours on site | Not listed |
+| Next pop-up | Thursday, December 31, 2026, 3–9 PM, 1022 Carolina Ave, Saint Cloud, FL 34769 |
+| Prices | Not listed |
