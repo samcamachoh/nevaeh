@@ -4,6 +4,7 @@ A focused, static landing page for Nevaeh — a mobile coffee cart at pop-ups in
 
 ## Site structure
 
+- A top banner for the next pop-up, when one is scheduled
 - The coffee cart, the drink photo, and the three cities, up front
 - A short list of the drinks on the cart
 - Instagram, Threads, and TikTok (@tastenevaeh), plus email for hosting
@@ -34,7 +35,7 @@ The visual direction is warm paper and plum: paper `#f3ece4`, plum `#834a65`, an
 
 ## Contact and schedule
 
-The public contact address is `info@nevaeh-coffee.com`. Upcoming pop-ups are on Instagram, Threads, and TikTok (`@tastenevaeh`). The page does not list dates, venues, prices, or hours.
+The public contact address is `info@nevaeh-coffee.com`. Upcoming pop-ups are on Instagram, Threads, and TikTok (`@tastenevaeh`). The page does not list prices. The current announcement is Thursday, December 31, 2026, from 3–9 PM at 1022 Carolina Ave, Saint Cloud, FL 34769. After 9 PM Eastern that day, the page script hides the banner and the matching line in the pop-ups section.
 
 ## SEO and AI discoverability
 
