@@ -11,6 +11,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Nevaeh Coffee Company">
   <meta name="theme-color" content="#834a65">
+  <meta name="color-scheme" content="light">
   <meta name="geo.region" content="US-FL">
   <meta name="geo.placename" content="Kissimmee, Orlando, Saint Cloud">
   <meta property="og:type" content="website">
@@ -31,36 +32,52 @@
   <meta name="twitter:image:alt" content="Nevaeh Coffee Company — mobile pop-up coffee cart">
   <link rel="icon" href="/apple-touch-icon.png" type="image/png" sizes="180x180">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" as="image" href="strawberry-matcha.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root{
       --plum:#834a65;
-      --plum-deep:#6d3b52;
-      --ink:#24141c;
+      --plum-deep:#6a3850;
+      --ink:#24181c;
+      --paper:#f3ece4;
+      --paper-2:#e9dfd4;
       --cream:#f7f3f1;
-      --white:#ffffff;
-      --muted:#6e5862;
-      --line:rgba(131,74,101,.28);
+      --white:#fffdfb;
+      --muted:#67545c;
+      --line:rgba(131,74,101,.22);
       --sans:Outfit,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      --serif:"Fraunces",ui-serif,Georgia,"Times New Roman",serif;
+      --header:76px;
     }
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:88px;background:var(--cream)}
+    html{scroll-behavior:smooth;scroll-padding-top:var(--header);background:var(--paper)}
     body{
       margin:0;
-      background:var(--cream);
+      background:var(--paper);
       color:var(--ink);
       font-family:var(--sans);
       font-weight:400;
-      line-height:1.7;
+      line-height:1.65;
       -webkit-font-smoothing:antialiased;
       text-rendering:optimizeLegibility;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:70;
+      opacity:.18;
+      background-image:url("grain.png");
+      background-size:96px 96px;
+      mix-blend-mode:multiply;
     }
     img{display:block;max-width:100%;height:auto}
     a{color:inherit}
     p{text-wrap:pretty}
-    .wrap{width:min(1080px,calc(100% - 48px));margin-inline:auto}
+    .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
     .skip{
       position:absolute;
       left:16px;
@@ -68,10 +85,9 @@
       z-index:90;
       background:var(--plum);
       color:var(--white);
-      font-family:var(--sans);
       font-size:.75rem;
       font-weight:500;
-      letter-spacing:.16em;
+      letter-spacing:.14em;
       text-transform:uppercase;
       text-decoration:none;
       padding:10px 14px;
@@ -92,25 +108,48 @@
       position:sticky;
       top:0;
       z-index:40;
-      background:rgba(247,243,241,.94);
+      background:rgba(243,236,228,.92);
       border-bottom:1px solid var(--line);
-      backdrop-filter:saturate(1.2) blur(8px);
+      backdrop-filter:saturate(1.15) blur(10px);
     }
     .nav{
-      min-height:76px;
-      display:grid;
-      grid-template-columns:48px 1fr 48px;
-      align-items:center;
-    }
-    .brand{
+      min-height:var(--header);
       display:flex;
       align-items:center;
-      justify-content:center;
-      gap:12px;
+      justify-content:space-between;
+      gap:20px;
+    }
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
       text-decoration:none;
       min-height:48px;
     }
-    .menu-toggle{
+    .mark{display:block;width:28px;height:36px}
+    .mark img{width:100%;height:100%;object-fit:contain}
+    .word{
+      font-family:var(--serif);
+      font-weight:600;
+      font-size:1.45rem;
+      letter-spacing:-.03em;
+      line-height:1;
+    }
+    .nav-desktop{
+      display:none;
+      align-items:center;
+      gap:8px 22px;
+    }
+    .nav-desktop a:not(.button){
+      display:inline-flex;
+      align-items:center;
+      min-height:44px;
+      text-decoration:none;
+      font-size:.92rem;
+      font-weight:500;
+    }
+    .nav-desktop a:not(.button):hover{color:var(--plum)}
+    .menu-toggle,.menu-close{
       width:48px;
       height:48px;
       display:inline-flex;
@@ -129,174 +168,199 @@
       background:currentColor;
       box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor;
     }
-    .mark{
-      display:block;
-      width:30px;
-      height:38px;
-    }
-    .mark img{width:100%;height:100%;object-fit:contain}
-    .word{
-      font-family:var(--sans);
-      font-weight:500;
-      font-size:1.35rem;
-      letter-spacing:-.02em;
-      line-height:1;
-    }
     .nav-panel{
       position:fixed;
       inset:0;
       z-index:80;
       display:flex;
       flex-direction:column;
-      justify-content:center;
-      gap:36px;
-      padding:28px clamp(28px,6vw,88px) 56px;
-      background:var(--cream);
+      padding:0 0 40px;
+      background:var(--paper);
       color:var(--ink);
       opacity:0;
       visibility:hidden;
-      transform:translateY(-12px);
-      transition:opacity .28s ease,transform .28s ease,visibility .28s ease;
+      transform:translateY(-10px);
+      transition:opacity .24s ease,transform .24s ease,visibility .24s ease;
     }
     .nav-panel.is-open{opacity:1;visibility:visible;transform:none}
     .nav-panel[hidden]{display:none}
     .panel-bar{
-      position:absolute;
-      top:0;
-      left:0;
-      right:0;
-    }
-    .menu-close{
-      width:48px;
-      height:48px;
-      display:inline-flex;
+      min-height:var(--header);
+      display:flex;
       align-items:center;
-      justify-content:center;
-      padding:0;
-      border:0;
-      background:transparent;
-      color:var(--plum);
-      font-family:var(--sans);
-      font-size:1.75rem;
-      font-weight:400;
-      line-height:1;
-      cursor:pointer;
+      justify-content:space-between;
+      border-bottom:1px solid var(--line);
     }
-    .nav-panel nav{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+    .menu-close{font-size:1.8rem;line-height:1;font-family:var(--sans)}
+    .nav-panel nav{
+      width:min(1120px,calc(100% - 40px));
+      margin:auto;
+      display:flex;
+      flex-direction:column;
+      align-items:flex-start;
+      gap:4px;
+    }
     .nav-panel nav a:not(.button){
       display:inline-flex;
       align-items:center;
-      min-height:52px;
-      font-size:clamp(2rem,4vw,3rem);
+      min-height:56px;
+      font-family:var(--serif);
+      font-size:clamp(2.2rem,8vw,3.4rem);
       font-weight:500;
       letter-spacing:-.03em;
       text-decoration:none;
     }
     .nav-panel nav a:not(.button):hover{color:var(--plum)}
-    .nav-panel .button{margin-top:20px}
+    .nav-panel .button{margin-top:18px}
     body.menu-open{overflow:hidden}
-    .hero{padding:clamp(96px,11vw,148px) 0 clamp(88px,12vw,136px)}
-    h1,h2{
-      margin:0;
-      font-family:var(--sans);
-      font-weight:600;
-      letter-spacing:-.04em;
-      line-height:.95;
-      text-wrap:balance;
+    .hero{padding:clamp(36px,6vw,72px) 0 clamp(48px,7vw,84px)}
+    .hero-grid{
+      display:grid;
+      gap:32px;
+      align-items:center;
     }
-    h1{font-size:clamp(3.6rem,6.4vw,5.6rem)}
-    .hero-copy,.find-copy{
+    h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(3.4rem,8vw,6.4rem);line-height:.9}
+    h2{font-size:clamp(2.4rem,5vw,4rem);line-height:.95}
+    .hero-copy,.section-copy,.find-copy{
       max-width:34rem;
-      margin:28px 0 0;
+      margin:22px 0 0;
       color:var(--muted);
       font-size:1.08rem;
-      font-weight:400;
-      line-height:1.75;
+      line-height:1.7;
     }
-    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+    .cities{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin:22px 0 0;
+      padding:0;
+      list-style:none;
+    }
+    .cities li{
+      padding:7px 12px;
+      border:1px solid var(--line);
+      background:rgba(255,253,251,.55);
+      font-size:.78rem;
+      font-weight:500;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
     .button{
       min-height:48px;
       display:inline-flex;
       align-items:center;
       justify-content:center;
-      padding:0 22px;
+      padding:0 20px;
       background:var(--plum);
       color:var(--white);
       border:1px solid var(--plum);
       text-decoration:none;
       font-size:.74rem;
       font-weight:500;
-      letter-spacing:.16em;
+      letter-spacing:.14em;
       line-height:1;
       text-transform:uppercase;
     }
-    .button.alt{
-      background:transparent;
-      color:var(--plum);
+    .button.alt{background:transparent;color:var(--plum)}
+    .hero-photo{
+      margin:0;
+      position:relative;
+      background:var(--paper-2);
+      border:1px solid var(--line);
+      overflow:hidden;
+    }
+    .hero-photo img{
+      width:100%;
+      aspect-ratio:4/5;
+      object-fit:cover;
+      object-position:center 42%;
+    }
+    .hero-photo figcaption{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:12px 14px;
+      background:var(--white);
+      border-top:1px solid var(--line);
+      font-size:.78rem;
+      font-weight:500;
+      letter-spacing:.1em;
+      text-transform:uppercase;
     }
     .drinks{
       background:var(--white);
-      padding:clamp(112px,13vw,160px) 0 clamp(88px,11vw,132px);
-    }
-    .drinks h2{font-size:clamp(2.6rem,4.6vw,3.8rem);letter-spacing:-.04em}
-    .menu{
-      list-style:none;
-      margin:48px 0 0;
-      padding:0;
+      padding:clamp(64px,8vw,104px) 0;
+      border-top:1px solid var(--line);
       border-bottom:1px solid var(--line);
     }
+    .drinks-head{
+      display:grid;
+      gap:16px;
+      margin-bottom:28px;
+    }
+    .menu{list-style:none;margin:0;padding:0}
     .menu li{
       display:grid;
-      grid-template-columns:minmax(14rem,.8fr) minmax(0,1.2fr);
-      gap:10px 56px;
-      align-items:baseline;
-      padding:34px 0;
+      grid-template-columns:3rem minmax(0,1fr);
+      gap:8px 16px;
+      padding:22px 0;
       border-top:1px solid var(--line);
     }
-    .menu h3{
-      margin:0;
-      font-family:var(--sans);
+    .menu li:last-child{border-bottom:1px solid var(--line)}
+    .menu-index{
+      font-size:.78rem;
       font-weight:500;
-      font-size:clamp(1.45rem,2.2vw,1.85rem);
-      line-height:1.15;
-      letter-spacing:-.03em;
+      letter-spacing:.12em;
+      color:var(--plum);
+      padding-top:.45rem;
     }
-    .menu p{
-      margin:0;
-      max-width:40rem;
-      color:var(--muted);
-      font-size:1.02rem;
-      line-height:1.7;
-    }
-    .menu-photo{align-items:start}
-    .menu-photo img{
-      width:min(240px,100%);
-      height:auto;
-      margin-top:16px;
-    }
+    .menu h3{font-size:clamp(1.45rem,2.4vw,1.9rem);line-height:1.1}
+    .menu p{grid-column:2;margin:8px 0 0;color:var(--muted);max-width:40rem}
     .find-us{
       background:var(--plum);
       color:var(--cream);
-      padding:clamp(120px,14vw,176px) 0 clamp(96px,12vw,148px);
+      min-height:calc(100svh - var(--header));
+      display:flex;
+      align-items:center;
+      padding:clamp(72px,9vw,120px) 0;
     }
-    .find-us h2{font-size:clamp(2.8rem,5vw,4.4rem);letter-spacing:-.04em;max-width:12ch}
-    .find-copy{color:var(--cream)}
+    .find-us h2{max-width:10ch}
+    .find-copy{color:var(--cream);max-width:38rem}
+    .find-us .cities li{
+      background:transparent;
+      border-color:rgba(247,243,241,.35);
+      color:var(--cream);
+    }
+    .socials{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 18px;
+      margin:26px 0 0;
+      padding:0;
+      list-style:none;
+    }
+    .socials a{
+      display:inline-flex;
+      align-items:center;
+      min-height:44px;
+      text-underline-offset:3px;
+    }
     .find-us .button{background:var(--white);color:var(--plum);border-color:var(--white)}
-    .find-us .button.alt{background:transparent;color:var(--cream);border-color:var(--cream)}
     footer{
-      background:var(--cream);
+      background:var(--paper);
       color:var(--ink);
       padding:36px 0 32px;
-      border-top:1px solid var(--line);
     }
     .footer-brand{
       display:flex;
       align-items:center;
       gap:12px;
-      margin:0 0 16px;
-      font-family:var(--sans);
-      font-weight:500;
-      font-size:clamp(1.25rem,2vw,1.5rem);
+      margin:0 0 8px;
+      font-family:var(--serif);
+      font-weight:600;
+      font-size:1.35rem;
       letter-spacing:-.03em;
       line-height:1;
     }
@@ -305,41 +369,42 @@
       flex-wrap:wrap;
       justify-content:space-between;
       gap:8px 28px;
-      font-size:.75rem;
-      font-weight:500;
-      letter-spacing:.12em;
-      text-transform:uppercase;
+      font-size:.92rem;
     }
     .footer-meta,.footer-social{
       display:flex;
       flex-wrap:wrap;
-      gap:8px 18px;
+      gap:4px 18px;
       margin:0;
     }
-    .footer-row a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
-    .footer-meta a{text-transform:none;letter-spacing:0;font-weight:400}
+    .footer-row a,.footer-meta span{
+      display:inline-flex;
+      align-items:center;
+      min-height:44px;
+    }
+    .footer-meta span{color:var(--muted)}
     :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
     .find-us :focus-visible{outline-color:var(--white)}
     ::selection{background:var(--plum);color:var(--white)}
-    @media(min-width:901px){
-      .wrap{width:min(1080px,calc(100% - 120px))}
+    @media(min-width:760px){
+      .wrap,.nav-panel nav{width:min(1120px,calc(100% - 72px))}
+      .menu-toggle{display:none}
+      .nav-desktop{display:flex}
+      .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(280px,.85fr);gap:48px}
+      .hero-photo{justify-self:end;width:min(100%,420px)}
+      .drinks-head{margin-bottom:36px}
+      .menu li{grid-template-columns:3.2rem minmax(12rem,.7fr) minmax(0,1.3fr);align-items:baseline;gap:12px 28px;padding:26px 0}
+      .menu p{grid-column:auto;margin:0}
     }
-    @media(max-width:800px){
-      .hero{padding:84px 0 72px}
-    }
-    @media(max-width:640px){
-      .wrap{width:min(1080px,calc(100% - 40px))}
-      .actions{width:100%}
-      .button{flex:1 1 100%}
-      .menu li{grid-template-columns:1fr;gap:8px;padding:28px 0}
-      .footer-row{flex-direction:column;align-items:flex-start}
+    @media(max-width:759px){
+      .actions .button{flex:1 1 100%}
     }
     @media(hover:hover){
       .button{transition:background .2s ease,color .2s ease,border-color .2s ease}
       .button:hover{background:var(--plum-deep);border-color:var(--plum-deep)}
       .button.alt:hover{background:var(--plum);color:var(--white);border-color:var(--plum)}
-      .find-us .button:hover{background:var(--cream);color:var(--plum);border-color:var(--cream)}
-      .find-us .button.alt:hover{background:var(--cream);color:var(--plum);border-color:var(--cream)}
+      .find-us .button:hover{background:var(--paper);color:var(--plum);border-color:var(--paper)}
+      .nav-desktop .button:hover{background:var(--plum-deep);border-color:var(--plum-deep);color:var(--white)}
     }
     @media(prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
@@ -347,8 +412,17 @@
     }
     @media(forced-colors:active){
       .button{border:1px solid ButtonText}
+      body::before{display:none}
     }
+    noscript .nav-desktop{display:flex;flex-wrap:wrap}
+    noscript .menu-toggle{display:none}
   </style>
+  <noscript>
+    <style>
+      .nav-desktop{display:flex !important;flex-wrap:wrap}
+      .menu-toggle{display:none !important}
+    </style>
+  </noscript>
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -470,18 +544,28 @@
 
   <header class="site-header">
     <div class="wrap nav">
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
-        <span class="menu-toggle-bars" aria-hidden="true"></span>
-      </button>
       <a class="brand" href="/">
         <span class="mark"><img src="mark-plum.png" alt="" width="416" height="512"></span>
         <span class="word">Nevaeh</span>
       </a>
-      <span class="nav-spacer" aria-hidden="true"></span>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#drinks">Drinks</a>
+        <a href="#pop-ups">Pop-ups</a>
+        <a href="mailto:info@nevaeh-coffee.com">Contact</a>
+        <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
-  <div id="site-menu" class="nav-panel" hidden>
-    <div class="wrap nav panel-bar">
+
+  <div id="site-menu" class="nav-panel" hidden role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="wrap panel-bar">
+      <a class="brand" href="/">
+        <span class="mark"><img src="mark-plum.png" alt="" width="416" height="512"></span>
+        <span class="word">Nevaeh</span>
+      </a>
       <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
     </div>
     <nav aria-label="Primary">
@@ -494,42 +578,60 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <h1 id="hero-title">Heaven,<br>poured.</h1>
-        <p class="hero-copy">Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud.</p>
-        <div class="actions">
-          <a class="button" href="#pop-ups">Find pop-ups</a>
-          <a class="button alt" href="#drinks">The drinks</a>
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="hero-title">Heaven,<br>poured.</h1>
+          <p class="hero-copy">Nevaeh is a mobile coffee cart. We pour espresso drinks at pop-ups all over Kissimmee, Orlando, and Saint Cloud.</p>
+          <ul class="cities">
+            <li>Kissimmee</li>
+            <li>Orlando</li>
+            <li>Saint Cloud</li>
+          </ul>
+          <div class="actions">
+            <a class="button" href="#pop-ups">Find pop-ups</a>
+            <a class="button alt" href="#drinks">The drinks</a>
+          </div>
         </div>
+        <figure class="hero-photo">
+          <img src="strawberry-matcha.jpg" width="900" height="1200" alt="Green matcha topped with pink strawberry cold foam in a Nevaeh cup.">
+          <figcaption>
+            <span>Strawberry Matcha</span>
+            <span>On the cart</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="drinks" id="drinks" aria-labelledby="drinks-title">
       <div class="wrap">
-        <h2 id="drinks-title">The drinks.</h2>
+        <div class="drinks-head">
+          <h2 id="drinks-title">The drinks.</h2>
+        </div>
         <ul class="menu">
           <li>
+            <span class="menu-index">01</span>
             <h3>Honey Vanilla Latte</h3>
             <p>Floral honey and soft vanilla round out a rich double shot without hiding the coffee.</p>
           </li>
           <li>
+            <span class="menu-index">02</span>
             <h3>Maple Pancake Shaken Espresso</h3>
             <p>Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.</p>
           </li>
           <li>
+            <span class="menu-index">03</span>
             <h3>Pumpkin Spiced Latte</h3>
             <p>Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.</p>
           </li>
           <li>
+            <span class="menu-index">04</span>
             <h3>Tiramisu Latte</h3>
             <p>Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
           </li>
-          <li class="menu-photo">
+          <li>
+            <span class="menu-index">05</span>
             <h3>Strawberry Matcha</h3>
-            <div>
-              <p>Matcha topped with strawberry cold foam.</p>
-              <img src="strawberry-matcha.jpg" width="900" height="1200" alt="Green matcha topped with pink strawberry cold foam in a Nevaeh cup.">
-            </div>
+            <p>Matcha topped with strawberry cold foam.</p>
           </li>
         </ul>
       </div>
@@ -539,10 +641,17 @@
       <div class="wrap">
         <h2 id="find-title">Follow<br>the cart.</h2>
         <p class="find-copy">Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at your market, storefront, church, or community gathering? Let’s talk.</p>
+        <ul class="cities">
+          <li>Kissimmee</li>
+          <li>Orlando</li>
+          <li>Saint Cloud</li>
+        </ul>
+        <ul class="socials">
+          <li><a href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></li>
+        </ul>
         <div class="actions">
-          <a class="button" href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="button alt" href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
-          <a class="button alt" href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
           <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
         </div>
       </div>
@@ -573,13 +682,30 @@
   var toggle = document.querySelector(".menu-toggle");
   var panel = document.getElementById("site-menu");
   var closeBtn = panel.querySelector(".menu-close");
+  var main = document.getElementById("main");
+  var header = document.querySelector(".site-header");
+  var footer = document.querySelector("footer");
   var open = false;
+  var hideTimer = 0;
+
+  function setInert(next) {
+    main.inert = next;
+    header.inert = next;
+    footer.inert = next;
+  }
+
+  function hidePanel() {
+    panel.hidden = true;
+  }
 
   function setOpen(next) {
+    if (next === open) return;
     open = next;
+    window.clearTimeout(hideTimer);
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
     toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     document.body.classList.toggle("menu-open", open);
+    setInert(open);
     if (open) {
       panel.hidden = false;
       requestAnimationFrame(function () {
@@ -589,15 +715,10 @@
       return;
     }
     panel.classList.remove("is-open");
-    var hide = function () { panel.hidden = true; };
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      hide();
+      hidePanel();
     } else {
-      panel.addEventListener("transitionend", function done(event) {
-        if (event.target !== panel || event.propertyName !== "opacity" || open) return;
-        panel.removeEventListener("transitionend", done);
-        hide();
-      });
+      hideTimer = window.setTimeout(hidePanel, 280);
     }
     toggle.focus();
   }
@@ -607,6 +728,9 @@
   panel.addEventListener("click", function (event) {
     if (event.target.closest("a")) setOpen(false);
   });
+  window.addEventListener("hashchange", function () {
+    if (open) setOpen(false);
+  });
   document.addEventListener("keydown", function (event) {
     if (!open) return;
     if (event.key === "Escape") {
@@ -615,7 +739,7 @@
       return;
     }
     if (event.key !== "Tab") return;
-    var focusable = panel.querySelectorAll("button, a");
+    var focusable = panel.querySelectorAll("a, button");
     var first = focusable[0];
     var last = focusable[focusable.length - 1];
     if (event.shiftKey && document.activeElement === first) {
@@ -625,6 +749,9 @@
       event.preventDefault();
       first.focus();
     }
+  });
+  window.matchMedia("(min-width: 760px)").addEventListener("change", function (event) {
+    if (event.matches && open) setOpen(false);
   });
 })();
 </script>
