@@ -1,10 +1,10 @@
 {
-  "rewrites": [
-    { "source": "/events", "destination": "/" },
-    { "source": "/bar", "destination": "/" },
-    { "source": "/area", "destination": "/" },
-    { "source": "/faq", "destination": "/" },
-    { "source": "/inquire", "destination": "/" }
+  "redirects": [
+    { "source": "/events", "destination": "/#pop-ups", "permanent": true },
+    { "source": "/bar", "destination": "/#drinks", "permanent": true },
+    { "source": "/area", "destination": "/#pop-ups", "permanent": true },
+    { "source": "/faq", "destination": "/#pop-ups", "permanent": true },
+    { "source": "/inquire", "destination": "/#pop-ups", "permanent": true }
   ],
   "headers": [
     {
