@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/events", "destination": "/#pop-ups", "permanent": true },
-    { "source": "/bar", "destination": "/#drinks", "permanent": true },
+    { "source": "/bar", "destination": "/menu/", "permanent": true },
+    { "source": "/menu", "destination": "/menu/", "permanent": true },
     { "source": "/area", "destination": "/#pop-ups", "permanent": true },
     { "source": "/faq", "destination": "/#pop-ups", "permanent": true },
     { "source": "/inquire", "destination": "/#pop-ups", "permanent": true }
@@ -44,6 +45,37 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/menu/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</menu.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\""
+        }
+      ]
+    },
+    {
+      "source": "/menu/index.html",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "</menu.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\""
+        }
+      ]
+    },
+    {
+      "source": "/menu.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Link",
+          "value": "</llms.txt>; rel=\"describedby\", </menu/>; rel=\"canonical\""
         }
       ]
     }

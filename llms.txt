@@ -4,7 +4,7 @@
 
 Base URL: https://nevaeh-coffee.com/
 
-Nevaeh (heaven spelled backward) is a pop-up coffee cart, not a brick-and-mortar café. The cart serves espresso drinks at markets, storefronts, churches, and community gatherings across Central Florida. Upcoming locations are posted on Instagram, Threads, and TikTok. Hosting inquiries go to info@nevaeh-coffee.com. The cart has no fixed street address, and the site does not list prices. On Thursday, December 31, 2026, Nevaeh will be open from 3–9 PM at 1022 Carolina Ave, Saint Cloud, FL 34769.
+Nevaeh (heaven spelled backward) is a pop-up coffee cart, not a brick-and-mortar café. The cart serves espresso drinks at markets, storefronts, churches, and community gatherings across Central Florida. Upcoming locations are posted on Instagram, Threads, and TikTok. Hosting inquiries go to info@nevaeh-coffee.com. The cart has no fixed street address. The menu lists 12 oz prices for standard coffee and specialty drinks. On Thursday, December 31, 2026, Nevaeh will be open from 3–9 PM at 1022 Carolina Ave, Saint Cloud, FL 34769.
 
 ### Service area
 
@@ -14,16 +14,20 @@ Nevaeh (heaven spelled backward) is a pop-up coffee cart, not a brick-and-mortar
 
 ### Signature drinks
 
-- Honey Vanilla Latte
-- Maple Pancake Shaken Espresso
-- Pumpkin Spiced Latte
-- Tiramisu Latte
-- Strawberry Matcha
+- Honey Vanilla Latte — $6.25
+- Maple Pancake Shaken Espresso — $6.50
+- Pumpkin Spiced Latte — $6.25
+- Tiramisu Latte — $6.75
+- Strawberry Matcha — $6.50
+
+Prices are for a 12 oz cup. Standard coffee starts at $3.50 for drip coffee.
 
 ## Pages
 
 - [Site overview](index.md): Full landing-page content in markdown — brand, drinks, service area, and contact links
 - [Home](/): Canonical HTML landing page
+- [Menu](/menu/): 12 oz prices for standard coffee and specialty drinks
+- [Menu markdown](menu.md): Markdown mirror of the menu
 
 ## Discoverability
 

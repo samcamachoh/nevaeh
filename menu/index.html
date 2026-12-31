@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Nevaeh Coffee Company</title>
+  <meta name="description" content="Nevaeh coffee cart menu with 12 oz prices for standard coffee and specialty drinks at pop-ups in Kissimmee, Orlando, and Saint Cloud, Florida.">
+  <link rel="canonical" href="https://nevaeh-coffee.com/menu/">
+  <link rel="alternate" type="text/markdown" href="https://nevaeh-coffee.com/menu.md" title="Markdown version">
+  <link rel="describedby" href="https://nevaeh-coffee.com/llms.txt" title="llms.txt">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Nevaeh Coffee Company">
+  <meta name="theme-color" content="#834a65">
+  <meta name="color-scheme" content="light">
+  <meta name="geo.region" content="US-FL">
+  <meta name="geo.placename" content="Kissimmee, Orlando, Saint Cloud">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Nevaeh Coffee Company">
+  <meta property="og:url" content="https://nevaeh-coffee.com/menu/">
+  <meta property="og:title" content="Menu | Nevaeh Coffee Company">
+  <meta property="og:description" content="12 oz prices for standard coffee and specialty drinks on the Nevaeh cart in Kissimmee, Orlando, and Saint Cloud.">
+  <meta property="og:image" content="https://nevaeh-coffee.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nevaeh Coffee Company — mobile pop-up coffee cart">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu | Nevaeh Coffee Company">
+  <meta name="twitter:description" content="12 oz prices for standard coffee and specialty drinks on the Nevaeh cart in Kissimmee, Orlando, and Saint Cloud.">
+  <meta name="twitter:image" content="https://nevaeh-coffee.com/og-image.png">
+  <meta name="twitter:image:alt" content="Nevaeh Coffee Company — mobile pop-up coffee cart">
+  <link rel="icon" href="/apple-touch-icon.png" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --plum:#834a65;
+      --plum-deep:#6a3850;
+      --ink:#24181c;
+      --paper:#f3ece4;
+      --paper-2:#e9dfd4;
+      --cream:#f7f3f1;
+      --white:#fffdfb;
+      --muted:#67545c;
+      --line:rgba(131,74,101,.22);
+      --sans:Outfit,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      --serif:"Fraunces",ui-serif,Georgia,"Times New Roman",serif;
+      --header:76px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:var(--header);background:var(--paper)}
+    body{
+      margin:0;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:var(--sans);
+      font-weight:400;
+      line-height:1.65;
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:70;
+      opacity:.18;
+      background-image:url("/grain.png");
+      background-size:96px 96px;
+      mix-blend-mode:multiply;
+    }
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+    p{text-wrap:pretty}
+    .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+    .skip{
+      position:absolute;
+      left:16px;
+      top:-48px;
+      z-index:90;
+      background:var(--plum);
+      color:var(--white);
+      font-size:.75rem;
+      font-weight:500;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      text-decoration:none;
+      padding:10px 14px;
+    }
+    .skip:focus{top:12px}
+    .sr-only{
+      position:absolute;
+      width:1px;
+      height:1px;
+      padding:0;
+      margin:-1px;
+      overflow:hidden;
+      clip:rect(0,0,0,0);
+      white-space:nowrap;
+      border:0;
+    }
+    .announce{
+      background:var(--plum);
+      color:var(--cream);
+      text-align:center;
+    }
+    .announce p{
+      margin:0;
+      padding:12px 0;
+      font-size:.98rem;
+      font-weight:500;
+      line-height:1.45;
+    }
+    .announce a{
+      color:inherit;
+      text-underline-offset:3px;
+    }
+    .announce :focus-visible{outline-color:var(--white)}
+    .announce[hidden]{display:none}
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:40;
+      background:rgba(243,236,228,.92);
+      border-bottom:1px solid var(--line);
+      backdrop-filter:saturate(1.15) blur(10px);
+    }
+    .nav{
+      min-height:var(--header);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+    .brand{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      text-decoration:none;
+      min-height:48px;
+    }
+    .mark{display:block;width:28px;height:36px}
+    .mark img{width:100%;height:100%;object-fit:contain}
+    .word{
+      font-family:var(--serif);
+      font-weight:600;
+      font-size:1.45rem;
+      letter-spacing:-.03em;
+      line-height:1;
+    }
+    .nav-desktop{
+      display:none;
+      align-items:center;
+      gap:8px 22px;
+    }
+    .nav-desktop a:not(.button){
+      display:inline-flex;
+      align-items:center;
+      min-height:44px;
+      text-decoration:none;
+      font-size:.92rem;
+      font-weight:500;
+    }
+    .nav-desktop a:not(.button):hover,
+    .nav-desktop a[aria-current="page"]{color:var(--plum)}
+    .menu-toggle,.menu-close{
+      width:48px;
+      height:48px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:0;
+      border:0;
+      background:transparent;
+      color:var(--plum);
+      cursor:pointer;
+    }
+    .menu-toggle-bars{
+      display:block;
+      width:20px;
+      height:2px;
+      background:currentColor;
+      box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor;
+    }
+    .nav-panel{
+      position:fixed;
+      inset:0;
+      z-index:80;
+      display:flex;
+      flex-direction:column;
+      padding:0 0 40px;
+      background:var(--paper);
+      color:var(--ink);
+      opacity:0;
+      visibility:hidden;
+      transform:translateY(-10px);
+      transition:opacity .24s ease,transform .24s ease,visibility .24s ease;
+    }
+    .nav-panel.is-open{opacity:1;visibility:visible;transform:none}
+    .nav-panel[hidden]{display:none}
+    .panel-bar{
+      min-height:var(--header);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      border-bottom:1px solid var(--line);
+    }
+    .menu-close{font-size:1.8rem;line-height:1;font-family:var(--sans)}
+    .nav-panel nav{
+      width:min(1120px,calc(100% - 40px));
+      margin:auto;
+      display:flex;
+      flex-direction:column;
+      align-items:flex-start;
+      gap:4px;
+    }
+    .nav-panel nav a:not(.button){
+      display:inline-flex;
+      align-items:center;
+      min-height:56px;
+      font-family:var(--serif);
+      font-size:clamp(2.2rem,8vw,3.4rem);
+      font-weight:500;
+      letter-spacing:-.03em;
+      text-decoration:none;
+    }
+    .nav-panel nav a:not(.button):hover{color:var(--plum)}
+    .nav-panel .button{margin-top:18px}
+    body.menu-open{overflow:hidden}
+    .button{
+      min-height:48px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:0 20px;
+      background:var(--plum);
+      color:var(--white);
+      border:1px solid var(--plum);
+      text-decoration:none;
+      font-size:.74rem;
+      font-weight:500;
+      letter-spacing:.14em;
+      line-height:1;
+      text-transform:uppercase;
+    }
+    h1,h2,h3{margin:0;font-family:var(--serif);font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+    h1{font-size:clamp(3.2rem,7vw,5.4rem);line-height:.92}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1}
+    .menu-hero{padding:clamp(36px,6vw,64px) 0 clamp(28px,4vw,40px)}
+    .menu-copy{
+      max-width:38rem;
+      margin:20px 0 0;
+      color:var(--muted);
+      font-size:1.08rem;
+      line-height:1.7;
+    }
+    .size-note{
+      display:inline-flex;
+      margin:22px 0 0;
+      padding:7px 12px;
+      border:1px solid var(--line);
+      background:rgba(255,253,251,.55);
+      font-size:.78rem;
+      font-weight:500;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .menu-section{
+      background:var(--white);
+      padding:clamp(48px,6vw,72px) 0;
+      border-top:1px solid var(--line);
+    }
+    .menu-section.alt{background:var(--paper)}
+    .section-head{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      align-items:end;
+      gap:8px 24px;
+      margin-bottom:8px;
+    }
+    .section-head p{
+      margin:0;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+    .menu{list-style:none;margin:0;padding:0}
+    .menu li{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto;
+      gap:6px 20px;
+      padding:22px 0;
+      border-top:1px solid var(--line);
+    }
+    .menu li:last-child{border-bottom:1px solid var(--line)}
+    .menu h3{grid-column:1;font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15}
+    .menu p{grid-column:1;margin:0;color:var(--muted);max-width:40rem}
+    .menu .price{
+      grid-column:2;
+      grid-row:1;
+      margin:0;
+      font-family:var(--serif);
+      font-size:1.35rem;
+      font-weight:600;
+      letter-spacing:-.03em;
+      color:var(--plum);
+      white-space:nowrap;
+    }
+    .addons{
+      padding:clamp(40px,5vw,64px) 0 clamp(56px,7vw,88px);
+      border-top:1px solid var(--line);
+    }
+    .addons p{margin:14px 0 0;color:var(--muted);max-width:38rem}
+    .addon-list{
+      list-style:none;
+      margin:22px 0 0;
+      padding:0;
+      display:grid;
+      gap:10px;
+    }
+    .addon-list li{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      padding:16px 0;
+      border-top:1px solid var(--line);
+      font-size:1.05rem;
+    }
+    .addon-list li:last-child{border-bottom:1px solid var(--line)}
+    footer{
+      background:var(--paper);
+      color:var(--ink);
+      padding:36px 0 32px;
+      border-top:1px solid var(--line);
+    }
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin:0 0 8px;
+      font-family:var(--serif);
+      font-weight:600;
+      font-size:1.35rem;
+      letter-spacing:-.03em;
+      line-height:1;
+    }
+    .footer-row{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:space-between;
+      gap:8px 28px;
+      font-size:.92rem;
+    }
+    .footer-meta,.footer-social{
+      display:flex;
+      flex-wrap:wrap;
+      gap:4px 18px;
+      margin:0;
+    }
+    .footer-row a,.footer-meta span{
+      display:inline-flex;
+      align-items:center;
+      min-height:44px;
+    }
+    .footer-meta span{color:var(--muted)}
+    :focus-visible{outline:2px solid var(--plum);outline-offset:3px}
+    ::selection{background:var(--plum);color:var(--white)}
+    @media(min-width:760px){
+      .wrap,.nav-panel nav{width:min(1120px,calc(100% - 72px))}
+      .menu-toggle{display:none}
+      .nav-desktop{display:flex}
+      .menu li{grid-template-columns:16.5rem minmax(0,1fr) 4.75rem;align-items:baseline;gap:12px 28px;padding:24px 0}
+      .menu h3,.menu p,.menu .price{grid-column:auto;grid-row:auto}
+      .menu .price{justify-self:end}
+    }
+    @media(hover:hover){
+      .button{transition:background .2s ease,color .2s ease,border-color .2s ease}
+      .button:hover{background:var(--plum-deep);border-color:var(--plum-deep)}
+      .nav-desktop .button:hover{background:var(--plum-deep);border-color:var(--plum-deep);color:var(--white)}
+    }
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{transition:none !important}
+    }
+    @media(forced-colors:active){
+      .button{border:1px solid ButtonText}
+      body::before{display:none}
+    }
+    noscript .nav-desktop{display:flex;flex-wrap:wrap}
+    noscript .menu-toggle{display:none}
+  </style>
+  <noscript>
+    <style>
+      .nav-desktop{display:flex !important;flex-wrap:wrap}
+      .menu-toggle{display:none !important}
+    </style>
+  </noscript>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":["FoodEstablishment","CafeOrCoffeeShop"],
+        "@id":"https://nevaeh-coffee.com/#business",
+        "name":"Nevaeh Coffee Company",
+        "url":"https://nevaeh-coffee.com/",
+        "hasMenu":{"@id":"https://nevaeh-coffee.com/menu/#menu"}
+      },
+      {
+        "@type":"Menu",
+        "@id":"https://nevaeh-coffee.com/menu/#menu",
+        "name":"Nevaeh coffee cart menu",
+        "description":"Standard coffee and specialty drinks, priced for a 12 oz cup.",
+        "url":"https://nevaeh-coffee.com/menu/",
+        "hasMenuSection":[
+          {
+            "@type":"MenuSection",
+            "name":"Standard coffee",
+            "hasMenuItem":[
+              {"@type":"MenuItem","name":"Drip Coffee","description":"Fresh-brewed house coffee.","offers":{"@type":"Offer","price":"3.50","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Espresso","description":"A double shot, pulled short.","offers":{"@type":"Offer","price":"3.50","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Americano","description":"Espresso lengthened with hot water.","offers":{"@type":"Offer","price":"4.25","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Cappuccino","description":"Espresso, steamed milk, and a thick cap of foam.","offers":{"@type":"Offer","price":"5.00","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Latte","description":"Espresso with steamed milk.","offers":{"@type":"Offer","price":"5.50","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Mocha","description":"Espresso, chocolate, and steamed milk.","offers":{"@type":"Offer","price":"5.75","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Iced Coffee","description":"Chilled coffee over ice.","offers":{"@type":"Offer","price":"4.00","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Iced Latte","description":"Espresso and cold milk over ice.","offers":{"@type":"Offer","price":"5.50","priceCurrency":"USD"}}
+            ]
+          },
+          {
+            "@type":"MenuSection",
+            "name":"Specialty drinks",
+            "hasMenuItem":[
+              {"@type":"MenuItem","name":"Honey Vanilla Latte","description":"Floral honey and soft vanilla round out a rich double shot without hiding the coffee.","offers":{"@type":"Offer","price":"6.25","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Maple Pancake Shaken Espresso","description":"Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.","offers":{"@type":"Offer","price":"6.50","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Pumpkin Spiced Latte","description":"Real pumpkin warmth, baking spice, and velvety milk.","offers":{"@type":"Offer","price":"6.25","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Tiramisu Latte","description":"Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa.","offers":{"@type":"Offer","price":"6.75","priceCurrency":"USD"}},
+              {"@type":"MenuItem","name":"Strawberry Matcha","description":"Matcha topped with strawberry cold foam.","image":"https://nevaeh-coffee.com/strawberry-matcha.jpg","offers":{"@type":"Offer","price":"6.50","priceCurrency":"USD"}}
+            ]
+          }
+        ]
+      },
+      {
+        "@type":"WebPage",
+        "@id":"https://nevaeh-coffee.com/menu/#webpage",
+        "url":"https://nevaeh-coffee.com/menu/",
+        "name":"Menu | Nevaeh Coffee Company",
+        "description":"Nevaeh coffee cart menu with 12 oz prices for standard coffee and specialty drinks.",
+        "isPartOf":{"@id":"https://nevaeh-coffee.com/#website"},
+        "about":{"@id":"https://nevaeh-coffee.com/#business"},
+        "inLanguage":"en-US"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <aside class="announce" id="announce" aria-label="Pop-up announcement">
+    <p class="wrap">We'll be open tomorrow, Thursday, December 31, from 3–9 PM at <a href="https://www.google.com/maps/search/?api=1&amp;query=1022+Carolina+Ave%2C+Saint+Cloud%2C+FL+34769">1022 Carolina Ave, Saint Cloud, FL 34769</a>.</p>
+  </aside>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <span class="mark"><img src="/mark-plum.png" alt="" width="416" height="512"></span>
+        <span class="word">Nevaeh</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="/menu/" aria-current="page">Menu</a>
+        <a href="/#pop-ups">Pop-ups</a>
+        <a href="mailto:info@nevaeh-coffee.com">Contact</a>
+        <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="site-menu" class="nav-panel" hidden role="dialog" aria-modal="true" aria-label="Site navigation">
+    <div class="wrap panel-bar">
+      <a class="brand" href="/">
+        <span class="mark"><img src="/mark-plum.png" alt="" width="416" height="512"></span>
+        <span class="word">Nevaeh</span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <nav aria-label="Primary">
+      <a href="/menu/" aria-current="page">Menu</a>
+      <a href="/#pop-ups">Pop-ups</a>
+      <a href="mailto:info@nevaeh-coffee.com">Contact</a>
+      <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <div class="wrap">
+        <h1 id="menu-title">The menu.</h1>
+        <p class="menu-copy">Standard coffee and the specialty drinks we pour on the cart. Every price is for a 12 oz cup.</p>
+        <p class="size-note">12 oz cups</p>
+      </div>
+    </section>
+
+    <section class="menu-section" id="standard" aria-labelledby="standard-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="standard-title">Standard coffee</h2>
+          <p>12 oz, unless noted</p>
+        </div>
+        <ul class="menu">
+          <li>
+            <h3>Drip Coffee</h3>
+            <p>Fresh-brewed house coffee, hot.</p>
+            <p class="price">$3.50</p>
+          </li>
+          <li>
+            <h3>Espresso</h3>
+            <p>A double shot, pulled short.</p>
+            <p class="price">$3.50</p>
+          </li>
+          <li>
+            <h3>Americano</h3>
+            <p>Espresso lengthened with hot water.</p>
+            <p class="price">$4.25</p>
+          </li>
+          <li>
+            <h3>Cappuccino</h3>
+            <p>Espresso, steamed milk, and a thick cap of foam.</p>
+            <p class="price">$5.00</p>
+          </li>
+          <li>
+            <h3>Latte</h3>
+            <p>Espresso with steamed milk.</p>
+            <p class="price">$5.50</p>
+          </li>
+          <li>
+            <h3>Mocha</h3>
+            <p>Espresso, chocolate, and steamed milk.</p>
+            <p class="price">$5.75</p>
+          </li>
+          <li>
+            <h3>Iced Coffee</h3>
+            <p>Chilled coffee over ice.</p>
+            <p class="price">$4.00</p>
+          </li>
+          <li>
+            <h3>Iced Latte</h3>
+            <p>Espresso and cold milk over ice.</p>
+            <p class="price">$5.50</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="menu-section alt" id="specialty" aria-labelledby="specialty-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="specialty-title">Specialty</h2>
+          <p>12 oz</p>
+        </div>
+        <ul class="menu">
+          <li>
+            <h3>Honey Vanilla Latte</h3>
+            <p>Floral honey and soft vanilla round out a rich double shot without hiding the coffee.</p>
+            <p class="price">$6.25</p>
+          </li>
+          <li>
+            <h3>Maple Pancake Shaken Espresso</h3>
+            <p>Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.</p>
+            <p class="price">$6.50</p>
+          </li>
+          <li>
+            <h3>Pumpkin Spiced Latte</h3>
+            <p>Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.</p>
+            <p class="price">$6.25</p>
+          </li>
+          <li>
+            <h3>Tiramisu Latte</h3>
+            <p>Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
+            <p class="price">$6.75</p>
+          </li>
+          <li>
+            <h3>Strawberry Matcha</h3>
+            <p>Matcha topped with strawberry cold foam.</p>
+            <p class="price">$6.50</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="addons" aria-labelledby="addons-title">
+      <div class="wrap">
+        <h2 id="addons-title">Add-ons</h2>
+        <p>Whole milk is included.</p>
+        <ul class="addon-list">
+          <li><span>Oat, almond, or coconut milk</span><span>$0.75</span></li>
+          <li><span>Extra espresso shot</span><span>$1.00</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="footer-brand">
+        <span class="mark"><img src="/mark-plum.png" alt="" width="416" height="512"></span>
+        Nevaeh Coffee Company
+      </p>
+      <div class="footer-row">
+        <p class="footer-meta">
+          <a href="mailto:info@nevaeh-coffee.com">info@nevaeh-coffee.com</a>
+          <span>Kissimmee · Orlando · Saint Cloud · Est. 2024</span>
+        </p>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/tastenevaeh" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.threads.net/@tastenevaeh" target="_blank" rel="noopener noreferrer">Threads<span class="sr-only"> (opens in a new tab)</span></a>
+          <a href="https://www.tiktok.com/@tastenevaeh" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a>
+        </p>
+      </div>
+    </div>
+  </footer>
+<script>
+(function () {
+  var toggle = document.querySelector(".menu-toggle");
+  var panel = document.getElementById("site-menu");
+  var closeBtn = panel.querySelector(".menu-close");
+  var main = document.getElementById("main");
+  var header = document.querySelector(".site-header");
+  var footer = document.querySelector("footer");
+  var open = false;
+  var hideTimer = 0;
+
+  function setInert(next) {
+    main.inert = next;
+    header.inert = next;
+    footer.inert = next;
+  }
+
+  function hidePanel() {
+    panel.hidden = true;
+  }
+
+  function setOpen(next) {
+    if (next === open) return;
+    open = next;
+    window.clearTimeout(hideTimer);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.classList.toggle("menu-open", open);
+    setInert(open);
+    if (open) {
+      panel.hidden = false;
+      requestAnimationFrame(function () {
+        panel.classList.add("is-open");
+        closeBtn.focus();
+      });
+      return;
+    }
+    panel.classList.remove("is-open");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      hidePanel();
+    } else {
+      hideTimer = window.setTimeout(hidePanel, 280);
+    }
+    toggle.focus();
+  }
+
+  toggle.addEventListener("click", function () { setOpen(!open); });
+  closeBtn.addEventListener("click", function () { setOpen(false); });
+  panel.addEventListener("click", function (event) {
+    if (event.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (!open) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      setOpen(false);
+      return;
+    }
+    if (event.key !== "Tab") return;
+    var focusable = panel.querySelectorAll("a, button");
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+  window.matchMedia("(min-width: 760px)").addEventListener("change", function (event) {
+    if (event.matches && open) setOpen(false);
+  });
+})();
+(function () {
+  var ends = Date.parse("2026-12-31T21:00:00-05:00");
+  if (!Number.isFinite(ends) || Date.now() < ends) return;
+  var banner = document.getElementById("announce");
+  if (banner) banner.hidden = true;
+})();
+</script>
+</body>
+</html>
