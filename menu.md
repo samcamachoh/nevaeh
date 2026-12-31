@@ -6,7 +6,7 @@
 - Home: [https://nevaeh-coffee.com/](https://nevaeh-coffee.com/)
 - Email: [info@nevaeh-coffee.com](mailto:info@nevaeh-coffee.com)
 
-Prices are for a 12 oz cup. Espresso is a double shot. These prices follow what small coffee shops around Kissimmee, Orlando, and Saint Cloud charge.
+Prices are for a 12 oz cup. Espresso is a double shot.
 
 ## Standard coffee
 

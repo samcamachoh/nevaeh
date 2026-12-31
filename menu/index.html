@@ -297,9 +297,11 @@
       border-top:1px solid var(--line);
     }
     .menu li:last-child{border-bottom:1px solid var(--line)}
-    .menu h3{font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15}
+    .menu h3{grid-column:1;font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15}
     .menu p{grid-column:1;margin:0;color:var(--muted);max-width:40rem}
     .price{
+      grid-column:2;
+      grid-row:1;
       margin:0;
       font-family:var(--serif);
       font-size:1.35rem;
@@ -324,9 +326,9 @@
       display:flex;
       justify-content:space-between;
       gap:16px;
-      max-width:28rem;
-      padding:12px 0;
+      padding:16px 0;
       border-top:1px solid var(--line);
+      font-size:1.05rem;
     }
     .addon-list li:last-child{border-bottom:1px solid var(--line)}
     footer{
@@ -372,7 +374,7 @@
       .menu-toggle{display:none}
       .nav-desktop{display:flex}
       .menu li{grid-template-columns:minmax(14rem,.7fr) minmax(0,1.3fr) auto;align-items:baseline;gap:12px 28px;padding:24px 0}
-      .menu p{grid-column:auto}
+      .menu h3,.menu p,.price{grid-column:auto;grid-row:auto}
     }
     @media(hover:hover){
       .button{transition:background .2s ease,color .2s ease,border-color .2s ease}
@@ -500,7 +502,7 @@
     <section class="menu-hero" aria-labelledby="menu-title">
       <div class="wrap">
         <h1 id="menu-title">The menu.</h1>
-        <p class="menu-copy">Standard coffee and the specialty drinks we pour on the cart. Prices are set for a 12 oz cup, in line with what small coffee shops around Kissimmee, Orlando, and Saint Cloud charge.</p>
+        <p class="menu-copy">Standard coffee and the specialty drinks we pour on the cart. Every price is for a 12 oz cup.</p>
         <p class="size-note">12 oz cups</p>
       </div>
     </section>
