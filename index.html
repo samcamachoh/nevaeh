@@ -321,7 +321,7 @@
     .menu{list-style:none;margin:0;padding:0}
     .menu li{
       display:grid;
-      grid-template-columns:3rem minmax(0,1fr);
+      grid-template-columns:3rem minmax(0,1fr) auto;
       gap:8px 16px;
       padding:22px 0;
       border-top:1px solid var(--line);
@@ -336,6 +336,24 @@
     }
     .menu h3{font-size:clamp(1.45rem,2.4vw,1.9rem);line-height:1.1}
     .menu p{grid-column:2;margin:8px 0 0;color:var(--muted);max-width:40rem}
+    .menu .price{
+      grid-column:3;
+      grid-row:1;
+      margin:0;
+      padding-top:.2rem;
+      font-family:var(--serif);
+      font-size:1.25rem;
+      font-weight:600;
+      letter-spacing:-.03em;
+      color:var(--plum);
+      white-space:nowrap;
+    }
+    .menu-note{
+      margin:18px 0 0;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    .menu-note a{text-underline-offset:3px}
     .find-us{
       background:var(--plum);
       color:var(--cream);
@@ -411,8 +429,9 @@
       .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(280px,.85fr);gap:48px}
       .hero-photo{justify-self:end;width:min(100%,420px)}
       .drinks-head{margin-bottom:36px}
-      .menu li{grid-template-columns:3.2rem minmax(12rem,.7fr) minmax(0,1.3fr);align-items:baseline;gap:12px 28px;padding:26px 0}
+      .menu li{grid-template-columns:3.2rem minmax(12rem,.7fr) minmax(0,1.3fr) auto;align-items:baseline;gap:12px 28px;padding:26px 0}
       .menu p{grid-column:auto;margin:0}
+      .menu .price{grid-column:auto;grid-row:auto;padding-top:0}
     }
     @media(max-width:759px){
       .actions .button{flex:1 1 100%}
@@ -490,41 +509,47 @@
           "https://www.threads.net/@tastenevaeh",
           "https://www.tiktok.com/@tastenevaeh"
         ],
-        "hasMenu":{"@id":"https://nevaeh-coffee.com/#menu"}
+        "hasMenu":{"@id":"https://nevaeh-coffee.com/menu/#menu"}
       },
       {
         "@type":"Menu",
-        "@id":"https://nevaeh-coffee.com/#menu",
+        "@id":"https://nevaeh-coffee.com/menu/#menu",
         "name":"Drinks on the Nevaeh coffee cart",
+        "url":"https://nevaeh-coffee.com/menu/",
         "hasMenuSection":{
           "@type":"MenuSection",
-          "name":"Signature drinks",
+          "name":"Specialty drinks",
           "hasMenuItem":[
             {
               "@type":"MenuItem",
               "name":"Honey Vanilla Latte",
-              "description":"Floral honey and soft vanilla round out a rich double shot without hiding the coffee."
+              "description":"Floral honey and soft vanilla round out a rich double shot without hiding the coffee.",
+              "offers":{"@type":"Offer","price":"6.25","priceCurrency":"USD"}
             },
             {
               "@type":"MenuItem",
               "name":"Maple Pancake Shaken Espresso",
-              "description":"Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning."
+              "description":"Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.",
+              "offers":{"@type":"Offer","price":"6.50","priceCurrency":"USD"}
             },
             {
               "@type":"MenuItem",
               "name":"Pumpkin Spiced Latte",
-              "description":"Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish."
+              "description":"Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.",
+              "offers":{"@type":"Offer","price":"6.25","priceCurrency":"USD"}
             },
             {
               "@type":"MenuItem",
               "name":"Tiramisu Latte",
-              "description":"Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour."
+              "description":"Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.",
+              "offers":{"@type":"Offer","price":"6.75","priceCurrency":"USD"}
             },
             {
               "@type":"MenuItem",
               "name":"Strawberry Matcha",
               "description":"Matcha topped with strawberry cold foam.",
-              "image":"https://nevaeh-coffee.com/strawberry-matcha.jpg"
+              "image":"https://nevaeh-coffee.com/strawberry-matcha.jpg",
+              "offers":{"@type":"Offer","price":"6.50","priceCurrency":"USD"}
             }
           ]
         }
@@ -595,7 +620,7 @@
         <span class="word">Nevaeh</span>
       </a>
       <nav class="nav-desktop" aria-label="Primary">
-        <a href="#drinks">Drinks</a>
+        <a href="/menu/">Menu</a>
         <a href="#pop-ups">Pop-ups</a>
         <a href="mailto:info@nevaeh-coffee.com">Contact</a>
         <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
@@ -615,7 +640,7 @@
       <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
     </div>
     <nav aria-label="Primary">
-      <a href="#drinks">Drinks</a>
+      <a href="/menu/">Menu</a>
       <a href="#pop-ups">Pop-ups</a>
       <a href="mailto:info@nevaeh-coffee.com">Contact</a>
       <a class="button" href="mailto:info@nevaeh-coffee.com?subject=Host%20a%20Nevaeh%20pop-up">Host Nevaeh</a>
@@ -635,7 +660,7 @@
           </ul>
           <div class="actions">
             <a class="button" href="#pop-ups">Find pop-ups</a>
-            <a class="button alt" href="#drinks">The drinks</a>
+            <a class="button alt" href="/menu/">The menu</a>
           </div>
         </div>
         <figure class="hero-photo">
@@ -658,28 +683,34 @@
             <span class="menu-index">01</span>
             <h3>Honey Vanilla Latte</h3>
             <p>Floral honey and soft vanilla round out a rich double shot without hiding the coffee.</p>
+            <p class="price">$6.25</p>
           </li>
           <li>
             <span class="menu-index">02</span>
             <h3>Maple Pancake Shaken Espresso</h3>
             <p>Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.</p>
+            <p class="price">$6.50</p>
           </li>
           <li>
             <span class="menu-index">03</span>
             <h3>Pumpkin Spiced Latte</h3>
             <p>Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.</p>
+            <p class="price">$6.25</p>
           </li>
           <li>
             <span class="menu-index">04</span>
             <h3>Tiramisu Latte</h3>
             <p>Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.</p>
+            <p class="price">$6.75</p>
           </li>
           <li>
             <span class="menu-index">05</span>
             <h3>Strawberry Matcha</h3>
             <p>Matcha topped with strawberry cold foam.</p>
+            <p class="price">$6.50</p>
           </li>
         </ul>
+        <p class="menu-note">Specialty prices are for a 12 oz cup. <a href="/menu/">See standard coffee and the full menu</a>.</p>
       </div>
     </section>
 

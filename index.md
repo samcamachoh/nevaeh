@@ -17,23 +17,25 @@ This markdown file is the LLM-friendly mirror of the home page. For a short agen
 
 ## The drinks
 
-### Honey Vanilla Latte
+The full menu, with 12 oz prices for standard coffee and specialty drinks, is at [https://nevaeh-coffee.com/menu/](https://nevaeh-coffee.com/menu/). A markdown copy is at [menu.md](https://nevaeh-coffee.com/menu.md).
+
+### Honey Vanilla Latte — $6.25
 
 Floral honey and soft vanilla round out a rich double shot without hiding the coffee.
 
-### Maple Pancake Shaken Espresso
+### Maple Pancake Shaken Espresso — $6.50
 
 Pure maple, vanilla, and cinnamon make this iced espresso taste like a slow Sunday morning.
 
-### Pumpkin Spiced Latte
+### Pumpkin Spiced Latte — $6.25
 
 Real pumpkin warmth, baking spice, and velvety milk—an autumn classic with Nevaeh polish.
 
-### Tiramisu Latte
+### Tiramisu Latte — $6.75
 
 Espresso, vanilla, creamy mascarpone-inspired foam, and cocoa in a dessert-like final pour.
 
-### Strawberry Matcha
+### Strawberry Matcha — $6.50
 
 Matcha topped with strawberry cold foam.
 
@@ -57,4 +59,4 @@ Upcoming pop-ups are posted on Instagram, Threads, and TikTok. Want Nevaeh at yo
 | Social handle | @tastenevaeh |
 | Fixed address | None — locations rotate with pop-ups |
 | Next pop-up | Thursday, December 31, 2026, 3–9 PM, 1022 Carolina Ave, Saint Cloud, FL 34769 |
-| Prices | Not listed |
+| Prices | 12 oz menu at https://nevaeh-coffee.com/menu/ |

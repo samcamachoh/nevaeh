@@ -17,4 +17,10 @@
       <image:caption>Green matcha topped with pink strawberry cold foam in a Nevaeh cup.</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://nevaeh-coffee.com/menu/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
