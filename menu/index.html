@@ -299,7 +299,7 @@
     .menu li:last-child{border-bottom:1px solid var(--line)}
     .menu h3{grid-column:1;font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15}
     .menu p{grid-column:1;margin:0;color:var(--muted);max-width:40rem}
-    .price{
+    .menu .price{
       grid-column:2;
       grid-row:1;
       margin:0;
@@ -373,8 +373,9 @@
       .wrap,.nav-panel nav{width:min(1120px,calc(100% - 72px))}
       .menu-toggle{display:none}
       .nav-desktop{display:flex}
-      .menu li{grid-template-columns:minmax(14rem,.7fr) minmax(0,1.3fr) auto;align-items:baseline;gap:12px 28px;padding:24px 0}
-      .menu h3,.menu p,.price{grid-column:auto;grid-row:auto}
+      .menu li{grid-template-columns:16.5rem minmax(0,1fr) 4.75rem;align-items:baseline;gap:12px 28px;padding:24px 0}
+      .menu h3,.menu p,.menu .price{grid-column:auto;grid-row:auto}
+      .menu .price{justify-self:end}
     }
     @media(hover:hover){
       .button{transition:background .2s ease,color .2s ease,border-color .2s ease}
@@ -597,7 +598,7 @@
     <section class="addons" aria-labelledby="addons-title">
       <div class="wrap">
         <h2 id="addons-title">Add-ons</h2>
-        <p>Whole milk is included. These extras match the usual add-on prices at small coffee shops.</p>
+        <p>Whole milk is included.</p>
         <ul class="addon-list">
           <li><span>Oat, almond, or coconut milk</span><span>$0.75</span></li>
           <li><span>Extra espresso shot</span><span>$1.00</span></li>
